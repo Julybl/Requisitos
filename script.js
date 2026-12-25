@@ -10,130 +10,201 @@
 
 const characters = [
 
-    {
+   {
         id: "tsubasa",
         name: "Tsubasa Ozora",
 
         normal: [
-            "Drive Shot.",
-            "Chilena milagrosa.",
-            "Intercepción V3.",
-            "Regate Lateral.",
-            "Tiro con efecto de larga distancia.",
-            "Twin Shot (Misaki).",
-            "Snowboard Dribble.",
-            "Wing Interception.",
-            "Angelical Slinding.",
-            "Charging Jump.",
-            "Cortina Aurora.",
-            "Danza aurora.",
-            "Wing Shot.",
-            "3D Shot.",
-            "Tiro deslizante.",
-            "Duo de oro del Nankatsu.",
+            "Drive Shot",
+            "Chilena Milagrosa",
+            "Intercepción V3",
+            "Regate Lateral",
+            "Tiro con efecto a larga distancia",
+            "Twin Shot (Misaki)",
+            "Snowboard Dribble",
+            "Wing Interception",
+            "Angelical Slinding",
+            "Charging Jump",
+            "Cortina Aurora",
+            "Danza Aurora",
+            "Wing Shot",
+            "3D Shot",
+            "Tiro Deslizante",
+            "Duo de oro del Nankatsu",
             "Tiro Triple Gimnastico",
-            "Súper specialty Overhead."
+            "Super Speciality Overhead",
+            "Pase en caída",
+            "Contra Remate Fénix con efecto (Hyuga - Xiao)",
+            "Defensa Submarino",
+            "Pase Paso Rápido",
+            "Pase corta cesped",
+            "Pase con efecto volador",
+            "Pase con efecto",
+            "Giro Santana",
+            "Giro Rivaul",
+            "Elevación de Tacón",
+            "Post-Rebound Overhead kick"
         ],
 
         special: [
             {
                 text: "Duo de oro de Japón (Hyuga)",
-                star: false
+                star: false,
+                crossed: true
             },
             {
-                text: "High Speed Tornado sky alpha (Misaki).",
-                star: false
+                text: "High Speed Tornado Sky Alpha (Misaki)",
+                star: false,
+                crossed: true
             },
             {
-                text: "La Coruna Beach atlantic O.S.S.",
-                star: false
+                text: "La Coruna Beach Atlantic O.S.S",
+                star: false,
+                crossed: true
             },
             {
-                text: "Tiro con efecto de roberto.",
-                star: false
+                text: "Tiro Con Efecto De Roberto",
+                star: false,
+                crossed: true
             },
             {
-                text: "Counter Arrow Shot.",
-                star: false
+                text: "Counter Arrow Shot",
+                star: false,
+                crossed: true
             },
             {
-                text: "Paracaidista Radical.",
-                star: false
+                text: "Paracaidista Radical",
+                star: false,
+                crossed: true
             },
             {
-                text: "Legenda de Cataluña.",
-                star: false
+                text: "Leyenda de Cataluña",
+                star: false,
+                crossed: true
             },
             {
-                text: "Dupla de oro (Misaki).",
-                star: true
+                text: "Intercepción Giratoria en Chilena",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro con Efecto Volador Zoid",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro con Efecto Fenix",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dupla de oro (Misaki)",
+                star: true,
+                crossed: true
             },
             {
                 text: "Drive Shot",
-                star: true
+                star: true,
+                crossed: true
             },
             {
                 text: "Double Asistencias Full Metal Phantom (Misaki, Shingo)",
-                star: true
+                star: true,
+                crossed: true
             }
         ]
     },
 
 
-    {
+   {
         id: "izawa",
         name: "Mamoru Izawa",
 
         normal: [
-            "Intercepción de Salto frontal.",
+            "Intercepción de Salto Frontal",
             "Trío del Shutetsu (Taki, Teppei)",
             "Disparo del Trío del Shutetsu (Taki, Teppei)",
-            "Cutting Sliding.",
-            "Slalom de alta velocidad.",
-            "Cracking Pass.",
-            "Barrida Divina.",
-            "Cabezazo en picado de 5 metros.",
-            "Pase deslizante.",
-            "Cabezazo de salto alto."
+            "Cutting Sliding",
+            "Slalom de Alta Velocidad",
+            "Cracking Pass",
+            "Barrida Divina",
+            "Cabezazo en Picado de 5 Metros",
+            "Pase Deslizante",
+            "Cabezazo de Salto Alto",
+            "Regate con finta",
+            "Demuestren de que están hechos",
+            "Demostración de calidad",
+            "Pase Corta cesped",
+            "Disparo Milagroso",
+            "Súper Cabezazo Aéreo",
+            "Despeje aéreo"
         ],
 
         special: [
             {
-                text: "Ataque Inesperado.",
-                star: false
+                text: "Ataque Inesperado",
+                star: false,
+                crossed: true
             },
             {
-                text: "Unmatched Interception.",
-                star: false
+                text: "Unmatched Interception",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Potenciación de disparo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Jaula de pajaros",
+                star: false,
+                crossed: true
             },
             {
                 text: "Long Straight Tackle",
-                star: true
+                star: true,
+                crossed: true
             }
         ]
     },
 
-
-    {
+   {
         id: "taki",
         name: "Taki Hajime",
 
         normal: [
-            "Disparo Veloz.",
+            "Disparo Veloz",
             "Trío del Shutetsu (Izawa, Teppei)",
-            "Duo de plata (Izawa, Teppei)",
-            "Balazo.",
-            "Cruzado Bestial."
+            "Duo de Plata (Izawa, Teppei)",
+            "Balazo",
+            "Cruzado Bestial",
+            "Regate Ace"
         ],
 
         special: [
-                        {
-                text: "Regate en línea recta.",
-                star: true
+            {
+                text: "Cabezazo Furtivo",
+                star: false,
+                crossed: true
             },
+            {
+                text: "Aceleración en carrera",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada de Taki",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate en linea recta",
+                star: true,
+                crossed: true
+            }
         ]
     },
-
 
     {
         id: "hyuga",
@@ -142,266 +213,407 @@ const characters = [
         normal: [
             "Neo Tiger Shot",
             "Regate en linea recta",
-            "Regate del tigre",
-            "Regate pesado del tigre",
-            "Chilena del tigre",
-            "Intercepción del tigre",
-            "Volea del tigre",
+            "Regate del Tigre",
+            "Chilena del Tigre",
+            "Intercepción del Tigre",
+            "Volea del Tigre",
             "Raiju Shot",
             "Jumping Tiger Heaver",
-            "Tiro del tigre demencial",
-            "Feroz entrada del tigre",
+            "Feroz entrada del Tigre",
             "Tiger Diving Header",
-            "Neo tiro del tigre invicto.",
-            "Jumping Raiju Shot (Tsubasa)"
+            "Neo Tiro del Tigre invicto",
+            "Jumping Raiju Shot (Tsubasa)",
+            "Pase del tigre",
+            "Tenacidad post jugada",
+            "Pase Raiju",
+            "Tiro Raiju en picada (Jito)",
+            "Curioso tiro del tigre",
+            "Raiju Shot en carrera",
+            "Regate del Tigre Pesado",
+            "Motivación en duo (Aoi)",
+            "¡Hazte un lado!",
+            "Avance imparable",
+            "Regate asesino",
+            "Diving Tackle",
+            "Chilena del Tigre Imparable",
+            "Chilena del Tigre en Picado",
         ],
 
         special: [
             {
                 text: "Raiju Shot (Blanquinegro)",
-                star: false
+                star: false,
+                crossed: true
             },
             {
-                text: "Tigre mellizo con efecto",
-                star: false
+                text: "Tigre Mellizo con efecto",
+                star: false,
+                crossed: true
             },
             {
-                text: "Stormy Resurection",
-                star: false
+                text: "Feroz rugido del tigre",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro del Tigre Final",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro del tigre demencial",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Chilena Raiju",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Stormy Resurrection",
+                star: false,
+                crossed: true
             },
             {
                 text: "Flash Raiju Shot (Tsubasa, Misaki)",
-                star: false
+                star: false,
+                crossed: true
             },
             {
-                text: "Chilena del tigre en dos fases",
-                star: false
+                text: "Chilena del Tigre en 2 fases",
+                star: false,
+                crossed: true
             },
             {
-                text: "Lighting Tiger Volley.",
-                star: false
+                text: "Lighting Tiger Volley",
+                star: false,
+                crossed: true
             },
             {
-                text: "Dragon's Tiger Shot (Hino).",
-                star: false
+                text: "Dragon's Tiger Shot (Hino)",
+                star: false,
+                crossed: true
             },
             {
-                text: "Contraremate del Tigre.",
-                star: false
+                text: "Contraremate Tigre",
+                star: false,
+                crossed: true
             },
             {
-                text: "Tiger Shot",
-                star: true
+                text: "Tiro del Tigre Zoid",
+                star: false,
+                crossed: true
             },
             {
-                text: "Heaven-Spitting Raiju Shot.",
-                star: true
-            }
+                text: "Invencible Raiju Shot",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro del Tigre (40)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Rey Tigre",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Tiger Shot★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Heaven Spitting Raiju Shot★",
+                star: true,
+                crossed: true
+            },
         ]
     },
 
 
-    {
+   {
         id: "sawada",
         name: "Takeshi Sawada",
 
         normal: [
-            "Fast Step Dribble.",
-            "Perfect Control Pass.",
-            "Technical Cross.",
-            "Solid Shot.",
-            "Meiwa's Duo (Hyuga).",
-            "Solid Pass.",
-            "Sudden Turn Pass.",
-            "Low Intercept."
+            "Fast Step Dribble",
+            "Perfect Control Pass",
+            "Technical Cross",
+            "Solid Shot",
+            "Meiwa's Duo (Hyuga)",
+            "Solid Pass",
+            "Sudden Turn Pass",
+            "Low Intercept",
+            "Regate súper técnico",
+            "Pase rápido",
+            "Apoyo de disparo",
+            "Nueva combinación",
+            "Juego debutante"
         ],
 
         special: [
             {
-                text: "Toho's Golden Duo (Hyuga).",
-                star: false
+                text: "Toho's Golden Duo (Hyuga)",
+                star: false,
+                crossed: true
             },
             {
-                text: "Thrust Tackle.",
-                star: false
+                text: "Thrust Tackle",
+                star: false,
+                crossed: true
             },
             {
-                text: "Toho Twin Shot (Hyuga)",
-                star: false
+                text: "Toho's Twin Shot (Hyuga)",
+                star: false,
+                crossed: true
             },
             {
-                text: "Toho's Academy Duo Relentles Attack (Sorimachi).",
-                star: false
+                text: "Toho's Academy Duo Relentics Atacck (Sorimachi)",
+                star: false,
+                crossed: true
             },
             {
-                text: "Tenacious Ball-Keeping Pass.",
-                star: true
+                text: "Tenacious Ball Keeping Pass",
+                star: true,
+                crossed: true
             }
         ]
     },
 
 
-    {
-        id: "ken-wakashimazu",
+  {
+        id: "wakashimazu",
         name: "Ken Wakashimazu",
 
         normal: [
-            "Back Kick.",
-            "Double Karate Defense Punch.",
-            "Wakado-Ryu Defensive Chop.",
-            "Solid Block.",
-            "Wakado-Ryu Crescent Kick.",
-            "Salto triangular."
+            "Back Kick",
+            "Double Karate Defense Punch",
+            "Wakado-Ryu Defensive Chop",
+            "Solid Block",
+            "Wakado-Ryu Crescent Kick",
+            "Salto Triangular",
+            "Blocaje Asesino",
+            "Remate Sorpresivo",
+            "Pase super largo",
+            "Blocaje en caída",
+            "Despeje en disparo",
+            "Despeje en golpe",
+            "Salvada Triangular",
         ],
 
         special: [
             {
-                text: "Desesperate Defensive Chop.",
-                star: false
+                text: "Desesperate Defensive Chop",
+                star: false,
+                crossed: true
             },
             {
-                text: "Salida Explosiva.",
-                star: false
+                text: "Salida Explosiva",
+                star: false,
+                crossed: true
             },
             {
-                text: "Agresive Diving Catch.",
-                star: false
+                text: "Agresive Diving Catch",
+                star: false,
+                crossed: true
             },
             {
-                text: "Wakado-Ryu High Jump Kick Catch",
-                star: true
+                text: "★Wakado-Ryu High Jump Kick Catch★",
+                star: true,
+                crossed: true
             },
             {
-                text: "Reconvertir a Delantero",
-                star: true
-            }
+                text: "★Reconvertir a Delantero★",
+                star: true,
+                crossed: true
+            },
         ]
     },
-
-
     {
-        id: "ken-wakashimazu-delantero",
-        name: "Ken Wakashimazu (Delantero)",
+        id: "wakashimazu-del",
+        name: "Ken Wakashimazu (Del)",
 
         normal: [
             "Duo Wakado Ryu (Nitta)",
-            "Patada aérea inversa Wakado Ryu.",
-            "Regate diestro.",
-            "Duo de ensueño del Meiwa. (Hyuga)",
-            "Wakado-Ryu Phantasmal Kick.",
-            "Wakado Ryu Match Kick"
+            "Patada Aerea Inversa Wakado Ryu",
+            "Regate diestro",
+            "Duo de ensueño de Meiwa (Hyuga)",
+            "Wakado-Ryu Phantasmal Kick",
+            "Wakado Ryu Match Kick",
+            "Entrada nueva",
+            "Pase de remate",
+            "Entrada de Jugador",
+            "Remate de cabeza super alto",
         ],
 
         special: [
             {
-                text: "Ultimate Wakado-Ryu Reverse aereal Topspin Kick.",
-                star: false
+                text: "Ultimate Wakado Ryu Reverse Aereal Topspin Kick",
+                star: false,
+                crossed: true
             },
             {
-                text: "Ultimate Technique: Protean Dimensión falcón Kick (Nitta)",
-                star: true
-            }
+                text: "★Ultimate Technique: Protean Dimension Falcon Kick (Nitta)★",
+                star: true,
+                crossed: true
+            },
         ]
     },
 
-
-    {
+   {
         id: "sorimachi",
         name: "Kazuki Sorimachi",
 
         normal: [
-            "Remate de Chilena.",
-            "Tiro Esfumado.",
-            "Intercepción sensitiva",
-            "Tiro Impacto Central",
-            "Volea de Salto rápido.",
-            "Paso afilado.",
-            "Unreleating Header.",
-            "Paso Ágil.",
-            "Intercepción Perspicaz."
+            "Remate de Chilena",
+            "Tiro esfumado",
+            "Intercepción Sensitiva",
+            "Volea de Salto Alto",
+            "Paso Afilado",
+            "Unreleating Header",
+            "Paso Ágil",
+            "Intercepción Perspicaz",
+            "Remate aéreo",
+            "Delantero de apoyo"
         ],
 
         special: [
             {
                 text: "Trinidad del Toho (Hyuga, Sawada)",
-                star: false
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro Impacto Central",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡El fútbol es un deporte en equipo!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ofensiva nuevo delantero",
+                star: false,
+                crossed: true
             },
             {
                 text: "Combinación Artilleros del Toho (Hyuga)",
-                star: true
+                star: true,
+                crossed: true
             }
         ]
     },
 
 
-    {
-        id: "yuzo-morisaki",
+  {
+        id: "morisaki",
         name: "Yuzo Morisaki",
 
         normal: [
-            "Puñetazo GGK.",
-            "Puñetazo Feroz.",
-            "Atajada Garra.",
-            "GGK Catch.",
-            "Atajada Súper Fina.",
-            "Salvada Súper Divina."
+            "Puñetazo GGK",
+            "Puñetazo Feroz",
+            "Atajada Garra",
+            "GGK Catch",
+            "Atajada Super Fina",
+            "Salvada Super Divina",
+            "Blocaje cerrado"
         ],
 
         special: [
             {
-                text: "Atajada Súper Garra G.K.",
-                star: false
+                text: "Atajada Súper Garra G.K",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Bloqueo mandibular",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lo Tengo Jaja",
+                star: false,
+                crossed: true
             },
             {
                 text: "¡Que me dé en algún sitio! ¡¡Por Favor!!",
-                star: true
+                star: true,
+                crossed: true
             }
         ]
     },
 
 
-    {
+  {
         id: "misaki",
         name: "Taro Misaki",
 
         normal: [
-            "Tenacious Last Pass.",
-            "Excellent artistic Dribble.",
-            "Boomerang Shot.",
-            "Double Diving Header.",
-            "Intercepción Chilena.",
-            "Magnificent Dribble.",
-            "Twin Shot (Tsubasa).",
-            "Magnificent Intercepction.",
-            "Duo champagne (Cualquier francés)",
-            "Tiki-Taka japonés",
-            "Chilena melliza"
+            "Tenacious Last Pass",
+            "Excellent Artistic Dribble",
+            "Boomerang Shot",
+            "Double Diving Header",
+            "Intercepción Chilena",
+            "Magnificent Dribble",
+            "Twin Shot (Tsubasa)",
+            "Magnificent Intercepction",
+            "Duo Champagne (Cualquier Francés)",
+            "Tiki-Taka Japonés",
+            "Chilena Melliza",
+            "Giro de Misaki",
+            "Neo tiro Mellizo (Tsubasa)"
         ],
 
         special: [
             {
-                text: "Artistic Touch Step.",
-                star: false
+                text: "Artistic Touch Step",
+                star: false,
+                crossed: true
             },
             {
-                text: "Flash Raiju Shot (Hyuga-Tsubasa).",
-                star: false
+                text: "Flash Raiju Shot (Hyuga, Tsubasa)",
+                star: false,
+                crossed: true
             },
             {
-                text: "Golden Twin Shot (Tsubasa).",
-                star: false
+                text: "Golden Twin Shot (Tsubasa)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Esto aún no acaba.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro S.S.S Zoid",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "S.S.S",
+                star: false,
+                crossed: true
             },
             {
                 text: "High Speed Tornado SKY Alpha (Tsubasa)",
-                star: true
+                star: true,
+                crossed: true
             },
             {
-                text: "SSS",
-                star: true
+                text: "S.S.S.S",
+                star: true,
+                crossed: true
             },
             {
-                text: "Duo de oro de Japón (Tsubasa).",
-                star: true
+                text: "Duo De Oro de Japón (Tsubasa)",
+                star: true,
+                crossed: true
             }
         ]
     },
@@ -413,36 +625,45 @@ const characters = [
 
         normal: [
             "¿Drive Shot?",
-            "Regate espectacular.",
-            "Pase Facial.",
-            "Pase Fuerte.",
-            "Pase Espectacular.",
-            "Ape Pass.",
-            "¿Trio De Oro? (Tsubasa, Misaki)",
-            "Entrada Obstinada.",
-            "Doble Defensa Obstinada (Urabe).",
-            "Nuevo Bloqueo Facial.",
-            "Intercepción de Salto Facial.",
-            "Skylab Face Block (Jito)."
+            "Regate Espectacular",
+            "Pase Facial",
+            "Pase Fuerte",
+            "Pase Espectacular",
+            "Ape Pass",
+            "¿Trío de Oro? (Tsubasa, Misaki)",
+            "Entrada obstinada",
+            "Doble Defensa Obstinada (Urabe)",
+            "Nuevo Bloqueo Facial",
+            "Intercepción de Salto Facial",
+            "Skylab Face Block (Jito)",
         ],
 
         special: [
             {
-                text: "¿Rainbow Flick?",
-                star: false
+                text: "Rainbow Flick",
+                star: false,
+                crossed: true
             },
             {
-                text: "Sliding Slide-Steal.",
-                star: false
+                text: "Sliding Slide Steal",
+                star: false,
+                crossed: true
             },
             {
-                text: "Bloqueo Horizontal lateral facial",
-                star: false
+                text: "Bloqueo Horizontal Lateral Facial",
+                star: false,
+                crossed: true
             },
             {
-                text: "Bloqueo Facial.",
-                star: true
-            }
+                text: "Bloqueo Facial Deluxe",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Bloqueo Facial★",
+                star: true,
+                crossed: true
+            },
         ]
     },
 
@@ -452,37 +673,61 @@ const characters = [
         name: "Kazuo/Masao Tachibana",
 
         normal: [
-            "Disparo Triangular.",
-            "Pase Técnico.",
-            "Pase Fuerte.",
-            "Gemelos Tachibana.",
-            "Bloqueo en Catapulta.",
-            "Pase del Mono.",
-            "Guardia del Mono.",
-            "Huracán En El cielo.",
-            "Disparo del Mono salvaje.",
-            "Intercepción Acrobática Coordinada.",
-            "Intercepción Ardilla Voladora.",
-            "Salto de la ardilla Voladora.",
-            "Cabeceó de la ardilla Voladora.",
-            "Tiro Mellizo.",
-            "Huracán en el cielo a baja altura.",
-            "Pared Catapulta.",
-            "Paso Zigzag a alta velocidad.",
-            "Disparo frontal en picada de la ardilla voladora.",
-            "Deslizamiento del Mono salvaje.",
-            "Entrada del Mono salvaje."
+            "Disparo Triangular",
+            "Pase Técnico",
+            "Pase Fuerte",
+            "Gemelos Tachibana",
+            "Bloqueo en Catapulta",
+            "Pase Del Mono",
+            "Guardia del mono",
+            "Huracán en el cielo",
+            "Disparo del Mono Salvaje",
+            "Intercepción Acrobática Coordinada",
+            "Intercepción Ardilla Voladora",
+            "Salto de la ardilla voladora",
+            "Cabeceo de la ardilla voladora",
+            "Tiro Mellizo",
+            "Huracán en el cielo a baja altura",
+            "Pared Catapulta",
+            "Paso ZigZag a Alta Velocidad.",
+            "Disparo Frontal en picada de la ardilla voladora",
+            "Deslizamiento del Mono salvaje",
+            "Entrada del Mono salvaje",
+            "Avance Mellizo",
+            "¡Envíanos ese pase!",
         ],
 
         special: [
             {
-                text: "Disparo de Catapulta Melliza (Gemelos, Jito).",
-                star: false
+                text: "Disparo de Catapulta Melliza (Gemelos, Jito)",
+                star: false,
+                crossed: true
             },
             {
-                text: "Catapulta Infernal Final",
-                star: true
-            }
+                text: "Noble Sacrificio",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El resto se los encargamos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Huracan En El Cielo A 60%",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Intercepción Huracan",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Catapulta Infernal Final★",
+                star: true,
+                crossed: true
+            },
         ]
     },
 
@@ -492,34 +737,56 @@ const characters = [
         name: "Hiroshi Jito",
 
         normal: [
-            "¡Yo envío a mis rivales a Volar!",
+            "¡Yo envío a mis rivales a volar!",
             "¡Esos pequeños trucos no van a funcionar!",
-            "Combinación Con Sano V1.",
-            "Combinación con Sano V2.",
-            "Bloqueo de salto con carga.",
-            "Intercepción Aguda.",
-            "Entrada Fuerte.",
-            "Launch Tackle.",
-            "Bloqueo de Alto poder.",
-            "¡Mira de que estoy realmente Hecho!",
-            "Bloqueo Inmortal.",
-            "Veloz Bloqueo Deslizante."
-            
+            "Combinación con Sano V1",
+            "Combinación con Sano V2",
+            "Bloqueo de Salto con Carga",
+            "Intercepción Aguda",
+            "Entrada Fuerte",
+            "Launch Tackle",
+            "Bloqueo de alto poder",
+            "¡Mira de lo que estoy hecho!",
+            "Bloqueo Inmortal",
+            "Veloz Bloqueo Deslizante",
+            "Avance Devastador",
+            "Detención Temporal",
+            "Mi cuerpo es Insensible al dolor.",
+            "Potente Intercepción Insensible",
+            "Frenado Rápido",
         ],
 
         special: [
             {
-                text: "Entrada combatiente.",
-                star: false
+                text: "Entrada Combatiente",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate Arrollador",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Embestida Locomotora",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super Bloqueo Combatiente",
+                star: false,
+                crossed: true
             },
             {
                 text: "Bloqueo Facial en Catapulta (Ishizaki)",
-                star: false
+                star: false,
+                crossed: true
             },
             {
-                text: "Poderosa Intercepción con Salto.",
-                star: true
-            }
+                text: "★Poderosa Intercepción con salto★",
+                star: true,
+                crossed: true
+            },
         ]
     },
 
@@ -529,40 +796,54 @@ const characters = [
         name: "Genzo Wakabayashi",
 
         normal: [
-            "Straight Defence.",
-            "Jumping Straight Defence.",
-            "Bloqueo desesperado con gorra.",
-            "Desvío de último momento.",
-            "Puñetazo doble SSGK.",
-            "Shuto defensivo SSGK.",
-            "¡Que me dé en algún Sitio! ¡¡Por favor!!",
-            "God Hand SGGK Catch.",
-            "Jumping SGGK Catch.",
-            "Perfect SGGK Catch.",
-            "SGGK Catch."
+            "Straight Defence",
+            "Jumping Straight Defence",
+            "Bloqueo Desesperado con Gorra",
+            "Desvío de últimos minutos",
+            "Puñetazo Doble SSGK",
+            "Shuto Defensivo SSGK",
+            "¡Que me dé en algún sitio!, ¡Por favor!",
+            "God Hand SGGK Catch",
+            "Jumping SGGK Catch",
+            "Perfect SGGK Catch",
+            "SGGK Catch.",
+            "Refuerzo para la revancha",
+            "Despeje de cabeza",
+            "Freno Inmediato",
+            "Pase Largo SSGK",
         ],
 
         special: [
             {
-                text: "Indomitable Shot-Stopper",
-                star: false
+                text: "Indomitable Shot Stopper",
+                star: false,
+                crossed: true
             },
             {
-                text: "Perfect SGGK catch",
-                star: false
+                text: "Perfect SGGK Catch",
+                star: false,
+                crossed: true
             },
             {
-                text: "¡Nadie puede marcarme un gol desde fuera del área penal!",
-                star: false
+                text: "¡Nadie puede marcarme un gol desde afuera del área del penal!",
+                star: false,
+                crossed: true
             },
             {
-                text: "SGGK Catch",
-                star: true
+                text: "Desafio del Dueño del Area",
+                star: false,
+                crossed: true
             },
             {
-                text: "Dar la vida por el arco",
-                star: true
-            }
+                text: "★SGGK Catch★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Dar la vida por el arco★",
+                star: true,
+                crossed: true
+            },
         ]
     },
 
@@ -571,37 +852,52 @@ const characters = [
         name: "Mitsuru Sano",
 
         normal: [
-"Disparo de chilena.",
-"Volea Acrobática Directa.",
-"Entrada Veloz.",
-"Disparo Bala.",
-"Chilena Técnica.",
-"Tiro de Raspón Frontal.",
-"Regate del Ratón.",
-"Pase Agresivo.",
-"Entrada Acrobática.",
-"Combinación con Jito V1. (Jito)",
-"Combinación con Jito V2. (Jito)",
-"Combinación con Jito V3. (Jito)",
-"Regate Acrobático.",
-"Pase Acrobático.",
-"Intercepción Acrobática.",
-"Veloz Pared Marsellesa.",
-"Espléndida Chilena."
+            "Disparo de Chilena",
+            "Volea Acrobática Directa",
+            "Entrada Veloz",
+            "Disparo Bala",
+            "Chilena Técnica",
+            "Tiro de Raspón Frontal",
+            "Regate del ratón",
+            "Pase Agresivo",
+            "Entrada Acrobática",
+            "Combinación con Jito V1 (Jito)",
+            "Combinación con Jito V2 (Jito)",
+            "Combinación con Jito V3 (Jito)",
+            "Regate Acrobático",
+            "Pase Acrobático",
+            "Intercepción Acrobática",
+            "Veloz Pared Mersellesa",
+            "Espléndida Chilena",
+            "Aprendizaje de Futsal",
+            "Ladrón de Movimientos",
         ],
 
         special: [
             {
-                text: "Zigzag Dribble BackStep",
-                star: false
+                text: "ZigZag Dribble BacksStep",
+                star: false,
+                crossed: true
             },
             {
-                text: "Nuevo Regate Acrobático.",
-                star: false
+                text: "Nuevo Regate Acrobático",
+                star: false,
+                crossed: true
             },
             {
-                text: "Catapulta combinación del Hirado (Jito)",
-                star: true
+                text: "El Mejor Aprendiz",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo Del Hirado Ataque/Defensa (Jito)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Catapulta Combinación del Hirado (Jito)★",
+                star: true,
+                crossed: true
             },
         ]
     },
@@ -611,30 +907,54 @@ const characters = [
         name: "Makoto Soda",
 
         normal: [
-"Tiro de Navaja.",
-"Pase de Navaja.",
-"Entrada de Navaja.",
-"Disparo de Navaja Inversa.",
-"Bloqueo de Navaja.",
-"Slice Tackle.",
-"Razor Dash.",
-"Intercepción de Navaja deslizante.",
-"Entrada de Navaja de doble filo.",
-"Cruzado de navaja."
+            "Tiro de Navaja",
+            "Pase de Navaja",
+            "Entrada de Navaja",
+            "Disparo de Navaja inversa",
+            "Bloqueo de Navaja",
+            "Slice Tackle",
+            "Razor Dash",
+            "Intercepción de Navaja Deslizante",
+            "Entrada de Navaja de Doble Dilo",
+            "Cruzado de Navaja",
+            "Potente Entrada Mortífera",
         ],
 
         special: [
             {
-                text: "Intercepción de Navaja en chilena.",
-                star: false
+                text: "Intercepción de Navaja en Chilena",
+                star: false,
+                crossed: true
             },
             {
-                text: "Intercepción de navaja tenaz.",
-                star: false
+                text: "Intercepción de Navaja Tenaz.",
+                star: false,
+                crossed: true
             },
             {
-                text: "¡No puedes escapar de mi Marcaje!",
-                star: true
+                text: "Conflicto Navaja",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Afilada Entrada Cortante",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Promesa de la final",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Obstinado y Afilado Marcaje",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¡No puedes escapar de mi marcaje!★",
+                star: true,
+                crossed: true
             },
         ]
     },
@@ -644,42 +964,61 @@ const characters = [
         name: "Hikaru Matsuyama",
 
         normal: [
-"Intercepción del Águila.",
-"Marca obstinada.",
-"Spirited Valiant Defense.",
-"Intercepción en reversa.",
-"Pase técnico persistente.",
-"Eagle Shot.",
-"Wild Eagle Shot.",
-"Ataque Avalancha.",
-"Eagle Pass.",
-"Bloqueo en equipo.",
-"Pase del aguila en asalto.",
-"Eagle Shot de lejana distancia.",
-"Pase del aguila de asalto.",
-"Tiro del águila y Tigre. (Hyuga).",
-"Defensa diligente.",
-"Ataque avalancha.",
-"Flash Flood Tackle.",
-"Matsuyama - Misugi Hotline. (Misugi)"
+            "Intercepción del Águila",
+            "Marca obstinada",
+            "Spirited Valiant Defense",
+            "Intercepción en reversa",
+            "Pase Técnico Persistente",
+            "Eagle Shot",
+            "Wild Eagle Shot",
+            "Ataque Avalancha",
+            "Eagle Pass",
+            "Bloqueo en equipo",
+            "Pase del Águila en asalto",
+            "Eagle Shot de lejana distancia",
+            "Pase del Águila de salto",
+            "Tiro del Águila y Tigre (Hyuga)",
+            "Defensa Diligente",
+            "Ataque Avalancha",
+            "Flash Flood Tackle",
+            "Matsuyama - Misugi Hotline (Misugi)",
         ],
 
         special: [
             {
-                text: "Intercepcion deslizante aguila salvaje.",
-                star: false
+                text: "Intercepción Deslizante del Águila Salvaje",
+                star: false,
+                crossed: true
             },
             {
-                text: "Quick Turn Pass.",
-                star: false
+                text: "Quick Turn Pass",
+                star: false,
+                crossed: true
             },
             {
-                text: "Eagle Shot.",
-                star: true
+                text: "Determinación del Capitán.",
+                star: false,
+                crossed: true
             },
             {
-                text: "Tiro Mellizo del aguila y tigre Final (Hyuga).",
-                star: true
+                text: "Raiju Eagle Shot",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Gran Retención del Balón",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Eagle Shot★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Tiro Mellizo del Águila y Tigre Final (Hyuga)★",
+                star: true,
+                crossed: true
             },
         ]
     },
@@ -689,21 +1028,23 @@ const characters = [
         name: "Takeshi Kishida",
 
         normal: [
-"Intercepción determinada.",
-"Bloqueo del tiburón en picado.",
-"Regate del Tiburón.",
-"Intercepción del tiburón.",
-"Cuarteto de Otomo (Urabe)."
+            "Intercepción determinada.",
+            "Bloqueo del tiburón en picado",
+            "Regate del Tiburón",
+            "Intercepción del Tiburón",
+            "Cuarteto de Otomo (Urabe)",
         ],
 
         special: [
             {
-                text: "Entrada del cuarteto del Otomo.",
-                star: false
+                text: "Entrada del Cuarteto de Otomo",
+                star: false,
+                crossed: true
             },
             {
-                text: "Entrada del Tiburón.",
-                star: true
+                text: "★Entrada del Tiburón★",
+                star: true,
+                crossed: true
             },
         ]
     },
@@ -762,53 +1103,228 @@ const characters = [
     name: "Jun Misugi",
 
     normal: [
-        "Robo Oportuno.",
-        "Pasos del aristócrata.",
-        "Furioso tiro con efecto.",
-        "Flip Feed.",
-        "Entrada trucada.",
-        "Noble Intercepción.",
-        "Magnífico regate.",
-        "Bloqueo en chilena.",
-        "Tapped Diving Volley.",
-        "Vaselina con finta.",
-        "Trick Tackle.",
-        "Bloqueo con salto.",
-        "Entrada con trabajo en equipo.",
-        "Heel Lift."
-    ],
+            "Robo Oportuno",
+            "Pasos del Aristócrata",
+            "Furioso tiro con efecto",
+            "Flip Feed",
+            "Entrada Trucada",
+            "Noble Intercepción",
+            "Magnífico Regate",
+            "Bloqueo en Chilena",
+            "Tapped Diving Volley",
+            "Vaselina con finta",
+            "Trick Tackle",
+            "Bloqueo con salto",
+            "Entrada con trabajo en equipo",
+            "Heel Lift.",
+            "Regate Tanque Pesado.",
+            "Entrada Tanque Pesado.",
+            "Tigre manso y Tigre feroz (Lee).",
+            "Power Shot.",
+            "Tiro Tanque Pesado.",
+            "Regate Feroz",
+            "Pesado Remate Derecho",
+            "Remate Tanque Volador",
+            "Pase Tanque Pesado",
+            "¡Es la estrella Koreana!",
+            "Por la Gloria (Lee)",
+            "Apoderado del Balón",
+            "¡Un gol más!",
+            "Potente Insistencia Feroz",
+            "Pase aéreo con efecto.",
+            "Duo de ensueño de Brasil (Santana).",
+            "Regate rebote.",
+            "Tiro con efecto en dos fases.",
+            "The Wonder defense.",
+            "Heel trick dribble.",
+            "Tiro mellizo de los brasileños de ensueño (Santana)",
+            "Chilena Voladora con efecto",
+            "Chilena explosiva en tres fases.",
+            "Pop-Up feed",
+            "Intercepción Flash",
+            "Cortina Aurora",
+            "Duo de ensueño (Tsubasa)",
+            "Pase de Tacón.",
+            "Volea con doble salto",
+            "Chilena en dos fases.",
+            "Finta Aurora",
+            "Detención Natural",
+            "Frenado Rápido",
+            "Entrada Estirada",
+            "Intercepción Deslizada",
+            "Estoy aquí para luchar",
+            "Recuperación de Tacón",
+            "Golpe en el aire doble",
+            "Patada doble desviada",
+            "Tienes miedo?",
+            "Fiu Fiu Fiu",
+            "Regate Con Disparo de Salto",
+            "Resistencia de la naturaleza",
+            "Blocaje y Frenado natural",
+            "Tiro angulo ajustado",
+            "Salvada Imprevista",
+            "Cruzado Ideal",
+            "Regresemos rápido al vestuario!",
+            "Está Vez me toca a mi",
+            "Pase Cortado",
+            "Finta Pre-Impacto",
+            "Potente Tiro Antibloqueo",
+            "Intercepción de copa de árbol",
+            "Estás Previsto",
+            "Finta de Rabona Continúa",
+            "Finta a alta velocidad",
+            "Entrada en Potencia",
+            "Solo me deje marcar...",
+            "Ruleta Madrileña",
+        ],
 
     special: [
-        {
-            text: "Defensa Técnica.",
-            star: false
-        },
-
-        {
-            text: "💀Bloqueo Suicida.💀",
-            star: false
-        },
-
-        {
-            text: "Elegantes pasos técnicos.",
-            star: false
-        },
-
-        {
-            text: "Heroica chilena.",
-            star: false
-        },
-
-        {
-            text: "3M (Matsuyama, Misaki.)",
-            star: false
-        },
-
-        {
-            text: "★Esplendido disparo de chilena.★",
-            star: true
-        }
-    ]
+            {
+                text: "Defensa Técnica.\\`",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "💀Bloqueo Suicida💀",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Elegantes pases técnicos.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Heroica Chilena.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "3M (Matsuyama, Misaki)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Esplendido disparo de Chilena.★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Super tiro Feroz.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ofensiva Koreana (Lee)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Tiro Mellizo Manso-Feroz (Lee)",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Tiro Mellizo diablos rojos (Lee).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cabezazo Diablo Rojo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Imponente Regate en Línea Recta",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Heavy Tank Canon",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Disparo Volador Milagroso★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Blocaje Madre Naturaleza",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Blocaje Madrileño de Ruleta",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Un adversario fuerte lo hace más divertido!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro Mellizo Simultaneo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Rapida Reacción Natural",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Busca de Venganza",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro Mellizo Antibarreras",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada de retroceso en dos fases.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Full Metal Phantom (Santana)★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "N.R.S",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "SantaNatureza",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Gran Dragón (Xiao, Santana)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Contraremate Natureza Zoid★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Contraremate Natureza",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro Eclipse.",
+                star: false,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -2927,66 +3443,117 @@ const characters = [
     name: "Michael",
 
     normal: [
-        "Entrada Inmóvil.",
-        "Regate Bomba de tiempo.",
-        "F.C.P",
-        "No Pressure Shot.",
-        "Entrada Veloz.",
-        "Pase solitario.",
-        "Angelical Dribble.",
-        "Escalera al cielo.",
-        "No Motion Cross.",
-        "Intercepción angelical.",
-        "Tiro Bomba de tiempo de extralargo alcance.",
-        "Pared Traviesa (Raphael)."
-    ],
+            "Entrada inmóvil",
+            "Regate bomba de tiempo",
+            "F.C.P",
+            "No Pressure Shot",
+            "Pase solitario",
+            "Angelical Dribble",
+            "Escalera al cielo",
+            "No motion cross",
+            "Intercepción angelical",
+            "Bomba de Tiempo de Extralargo alcance",
+            "Pared Traviesa(Raphael)",
+            "Muchas gracias",
+            "Angel caído del cielo",
+            "Control tranquilo",
+            "Cabezazo alado",
+            "Robo descuidado",
+            "Disparo descuidado",
+            "Regate Zigzag",
+            "Chilena de Micael",
+            "Contraremate solitario",
+            "Combate Aéreo Angel",
+            "Robo Trasero",
+            "Simulación de Entrenamiento",
+            "Disparo de Rebote calculado",
+            "Matchup",
+            "Regate Voltereta",
+            "Detención de disparo",
+        ],
 
     special: [
-        {
-            text: "Chilena Salto Triangular final (Raphael).",
-            star: false
-        },
-
-        {
-            text: "Tornado Fire Demon",
-            star: true
-        },
-
-        {
-            text: "Tornado Arrow Raiju Shot.",
-            star: false
-        },
-
-        {
-            text: "Un milimetro del cielo",
-            star: true
-        },
-
-        {
-            text: "Bloqueo de Monserrat.",
-            star: false
-        },
-
-        {
-            text: "Intercepción Meteórica.",
-            star: false
-        },
-
-        {
-            text: "Escalera al cielo frenado a mitad de camino.",
-            star: false
-        },
-
-        {
-            text: "Deslizamiento angelical V2.",
-            star: false
-        },
-
-        {
-            text: "Milagroso disparo de dragón de penal.",
-            star: false
-        }
-    ]
+            {
+                text: "Chilena salto triangular final (Raphael)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada Contraespejo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Robo Aéreo Serio",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Es Micael!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡¡¡Come On Micael!!!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El Demonio del Campo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tornado Arrow Raiju Shot",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Bloqueo de Monserrat",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Escalera al cielo frenado a mitad de camino",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Intercepción Meteórica",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Deslizamiento angelical V2",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Milagroso disparo de dragón de penal",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tres Profecías...",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Una Terrible Tragedia....",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Tornado Fire Demon★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Un milimetro del cielo★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3222,240 +3789,359 @@ const characters = [
 },
 
 {
-    id: "kiyora",
-    name: "Kiyora Jin",
+        id: "kiyora",
+        name: "Jin Kiyora",
 
-    normal: [
-        "Intercepción miniatura",
-        "Bloqueo Breakdance",
-        "Control Breakdance",
-        "Regate ágil",
-        "Entrada a baja altura",
-        "Corte de regreso",
-        "Pase previsible",
-        "Regate pequeño",
-        "Disparo Breakdance.",
-        "Embestida en picada.",
-        "Marcaje pequeño."
-    ],
+        normal: [
+            "Intercepción miniatura",
+            "Bloqueo Breakdance",
+            "Control Breakdance",
+            "Regate ágil",
+            "Entrada a baja altura",
+            "Corte de regreso",
+            "Pase previsible",
+            "Regate pequeño",
+            "Disparo Breakdance.",
+            "Embestida en picada.",
+            "Marcaje pequeño.",
+            "Avance al límite",
+            "Control Cruzado",
+            "Regate diminuto",
+            "Elevación de Balón"
+        ],
 
-    special: [
-        {
-            text: "Breakdance",
-            star: true
-        },
-
-        {
-            text: "Pase al límite.",
-            star: false
-        },
-
-        {
-            text: "Elección de lado",
-            star: false
-        },
-
-        {
-            text: "Disparo Backspin a alta velocidad",
-            star: true
-        }
-    ]
-},
-
-{
-    id: "sae",
-    name: "Sae Itoshi",
-
-    normal: [
-        "Tiro ajustado",
-        "Regate numérico",
-        "Choque controlado",
-        "Pase perfecto",
-        "Danza numérica.",
-        "Tijeras a alta velocidad.",
-        "Pase con efecto.",
-        "Entrada deslizante.",
-        "Control perfecto.",
-        "Abrumadora diferencia.",
-        "Nuevo Pase perfecto.",
-        "Diferencia abrumadora.",
-        "Giro mágico.",
-        "Escape perfecto.",
-        "Pase numerico.",
-        "Cruzado perfecto.",
-        "Pase exterior.",
-        "Finta de último minuto.",
-        "Pase ultra curvo."
-    ],
-
-    special: [
-        {
-            text: "Angel y Demonio (Shidou)",
-            star: false
-        },
-
-        {
-            text: "Drive Shot.",
-            star: false
-        },
-
-        {
-            text: "Quiero tus alas",
-            star: true
-        },
-
-        {
-            text: "Ataque numeroso.",
-            star: false
-        },
-
-        {
-            text: "Egoista (Aiku)",
-            star: false
-        }
-    ]
-},
+        special: [
+            {
+                text: "Pase al límite.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Elección de lado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "BreakDance",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Presion de perros de caza (Kurona)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Backspin a alta velocidad",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
 
 {
-    id: "lavinho",
-    name: "Lavinho",
+        id: "sae",
+        name: "Sae Itoshi",
 
-    normal: [
-        "Danza mariposa.",
-        "Apertura de alas.",
-        "Presentación al mundo.",
-        "Desequilibrio mariposa.",
-        "Juego libre.",
-        "Pase creativo.",
-        "Pinpoint Pass.",
-        "Finta con estilo.",
-        "Pases creativos artísticos (Pierre).",
-        "¡Voy a salir!",
-        "¡Celebración mariposa!"
-    ],
+        normal: [
+            "Tiro ajustado",
+            "Regate numérico",
+            "Choque controlado",
+            "Pase perfecto",
+            "Danza numérica.",
+            "Tijeras a alta velocidad.",
+            "Pase con efecto.",
+            "Entrada deslizante.",
+            "Control perfecto.",
+            "Abrumadora diferencia.",
+            "Nuevo Pase perfecto.",
+            "Diferencia abrumadora.",
+            "Giro mágico.",
+            "Escape perfecto.",
+            "Pase numerico.",
+            "Cruzado perfecto.",
+            "Pase exterior.",
+            "Finta de último minuto.",
+            "Pase ultra curvo.",
+            "Análisis pre partido",
+            "Control Perfecto",
+            "Provocación con el balón",
+            "Saque Inicial",
+            "Avance Perfecto",
+            "Pase sin control",
+            "Preparación",
+            "Robo Sencillo"
+        ],
 
-    special: [
-        {
-            text: "Dios Mariposa",
-            star: false
-        },
-
-        {
-            text: "Regate compacto con finta.",
-            star: false
-        },
-
-        {
-            text: "Remate infiltrado con finta",
-            star: true
-        }
-    ]
-},
+        special: [
+            {
+                text: "Angel y Demonio (Shidou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Control de último momento",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Me Voy",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Drive Shot.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ataque numeroso.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pase Curvo Perfecto",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regates Perfectos Consecutivos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Apuesta Motivadora",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Egoista (Aiku)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Quiero tus alas (Shidou)",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
 
 {
-    id: "snuffy",
-    name: "Marc Snuffy",
+        id: "lavinho",
+        name: "Lavinho",
 
-    normal: [
-        "Cabeceó fénix.",
-        "Regate corona.",
-        "Entrada renacida.",
-        "Pase en picado.",
-        "Pase super preciso.",
-        "Sigan el plan.",
-        "Control Fénix.",
-        "Regate Fénix.",
-        "Nueva Visión fénix.",
-        "Intercepción Fénix."
-    ],
+        normal: [
+            "Danza mariposa.",
+            "Apertura de alas.",
+            "Presentación al mundo.",
+            "Desequilibrio mariposa.",
+            "Juego libre.",
+            "Pase creativo.",
+            "Pinpoint Pass.",
+            "Finta con estilo.",
+            "Pases creativos artísticos (Pierre).",
+            "¡Voy a salir!",
+            "¡Celebración mariposa!",
+            "Burla Mariposa",
+            "Reto de lavinho",
+            "¡Riquísimo! (Bachira)",
+            "Vuelo Mariposa",
+            "Celebración mariposa"
+        ],
 
-    special: [
-        {
-            text: "¡A trabajar!",
-            star: true
-        },
-
-        {
-            text: "Intercepción planeada.",
-            star: false
-        },
-
-        {
-            text: "Disparo pasado y futuro (Barou).",
-            star: false
-        },
-
-        {
-            text: "De aquí hasta mi retiro... Soy el mejor jugador del mundo",
-            star: true
-        }
-    ]
-},
+        special: [
+            {
+                text: "Dios Mariposa",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate compacto con finta.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Tada!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nueva elevación mariposa",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Diversión!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Remate infiltrado con finta",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
 
 {
-    id: "chris",
-    name: "Chris Prince",
+        id: "snuffy",
+        name: "Marc Snuffy",
 
-    normal: [
-        "Bloqueo titan.",
-        "Intercepción Magnífica.",
-        "Apuesta al futuro.",
-        "Entrada fuerza máxima.",
-        "Pase inglés.",
-        "Carrera Titan.",
-        "Patético tu disparo.",
-        "Intimidación del héroe perfecto.",
-        "¡Bravo!",
-        "¡¡Agua Prince!!"
-    ],
+        normal: [
+            "Cabeceó fénix.",
+            "Regate corona.",
+            "Entrada renacida.",
+            "Pase en picado.",
+            "Pase super preciso.",
+            "Sigan el plan.",
+            "Control Fénix.",
+            "Regate Fénix.",
+            "Nueva Visión fénix.",
+            "Intercepción Fénix.",
+            "Avance Danzante",
+            "Pase Super Curvo",
+            "Reto de Snuffy",
+            "Avance Triunfante",
+            "Duo copión (Reo)",
+            "Análisis ojo de águila",
+            "Perdona"
+        ],
 
-    special: [
-        {
-            text: "KnuckleBall",
-            star: false
-        },
+        special: [
+            {
+                text: "Intercepción planeada.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate Corona Curvo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo pasado y futuro (Barou).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Sesión de entrenamiento",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El Mejor Jugador del Planeta",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Silencio!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "De aquí hasta mi retiro... Soy el mejor jugador del mundo",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "¡A trabajar!",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
 
-        {
-            text: "Abrumenlos city.",
-            star: false
-        },
+{
+        id: "prince",
+        name: "Chris Prince",
 
-        {
-            text: "El Héroe Perfecto",
-            star: true
-        }
-    ]
-},
+        normal: [
+            "Bloqueo titan.",
+            "Intercepción Magnífica.",
+            "Apuesta al futuro.",
+            "Entrada fuerza máxima.",
+            "Pase inglés.",
+            "Carrera Titan.",
+            "Patético tu disparo.",
+            "Intimidación del héroe perfecto.",
+            "¡Bravo!",
+            "¡¡Agua Prince!!",
+            "Elevación Principe",
+            "Desafío de Prince",
+            "Pase curvado",
+        ],
+
+        special: [
+            {
+                text: "KnuckleBall",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Remate del individualista N1",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pase Ascendente",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo Egoísta (Rin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Emoción Egoista",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Abrumenlos city.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★El Héroe Perfecto★",
+                star: true,
+                crossed: true
+            },
+        ]
+    },
 
 {
     id: "luna",
     name: "Leonardo Luna",
 
     normal: [
-        "Regate Español.",
-        "Avance Furioso.",
-        "Control español.",
-        "Bicicletas a alta velocidad.",
-        "Giro Español.",
-        "¡Te estoy robando!"
-    ],
+            "Regate Español.",
+            "Avance Furioso.",
+            "Control español.",
+            "Bicicletas a alta velocidad.",
+            "Giro Español.",
+            "¡Te estoy robando!",
+            "Movimientos Españoles",
+        ],
 
     special: [
-        {
-            text: "Entrada Mundial (Loki, Dada Silva, Pablo, Blake).",
-            star: false
-        },
-
-        {
-            text: "¿De verdad piensas que puedes ganarme?",
-            star: true
-        },
-
-        {
-            text: "Diferencia de nivel mundial.",
-            star: false
-        }
-    ]
+            {
+                text: "Entrada Mundial (Loki, Dada Silva, Blake).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Diferencia de nivel mundial.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¿De verdad piensas que puedes ganarme?★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3463,194 +4149,252 @@ const characters = [
     name: "Julian Loki",
 
     normal: [
-        "Very Slow.",
-        "Remate del N1.",
-        "Cabeceó Nórdico.",
-        "Intercepción flash.",
-        "Intercepción a alta velocidad.",
-        "Entrada deslizante.",
-        "Regate Danzante rápido.",
-        "Pared talentosa (Pierre)",
-        "bloqueó nórdico.",
-        "Impulso Veloz.",
-        "Control Veloz.",
-        "Robo Nórdico.",
-        "Intmidante presencia nórdica.",
-        "Veloz regate Zigzag.",
-        "Pase Veloz",
-        "Maestro Y Alumno. (Rin)",
-        "Entrada Veloz.",
-        "Marcaje a alta velocidad."
-    ],
+            "Very Slow.",
+            "Remate del N1.",
+            "Cabeceó Nórdico.",
+            "Intercepción flash.",
+            "Intercepción a alta velocidad.",
+            "Entrada deslizante.",
+            "Regate Danzante rápido.",
+            "Pared talentosa (Pierre)",
+            "bloqueó nórdico.",
+            "Impulso Veloz.",
+            "Control Veloz.",
+            "Robo Nórdico.",
+            "Intmidante presencia nórdica.",
+            "Veloz regate Zigzag.",
+            "Pase Veloz",
+            "Maestro Y Alumno. (Rin)",
+            "Entrada Veloz.",
+            "Marcaje a alta velocidad.",
+            "Toques suaves",
+        ],
 
     special: [
-        {
-            text: "Bloqueo del Dios de la velocidad",
-            star: false
-        },
-
-        {
-            text: "Disparo del Dios nordico",
-            star: true
-        },
-
-        {
-            text: "Disparo a velocidad completa.",
-            star: false
-        },
-
-        {
-            text: "Loco y Arrogante (Hugo)",
-            star: false
-        },
-
-        {
-            text: "Ataque Nueva Francia (Charles, Hugo)",
-            star: false
-        },
-
-        {
-            text: "¿It's Okay?",
-            star: false
-        },
-
-        {
-            text: "Entrada Mundial (Luna, Silva, Pablo, Blake)",
-            star: false
-        },
-
-        {
-            text: "Maldito Lunatico (Rin)",
-            star: false
-        }
-    ]
+            {
+                text: "Bloqueo del Dios de la velocidad",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super Control en carrera",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Doble Intercepción (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super Sprint",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo a velocidad completa.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Loco y Arrogante (Hugo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ataque Nueva Francia (Charles, Hugo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¿It's Okay?",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada Mundial (Luna, Silva, Blake)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Maldito Lunatico (Rin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Disparo del Dios nordico★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
-    id: "charles",
-    name: "Charles Chevalier",
+        id: "charles",
+        name: "Charles Chevalier",
 
-    normal: [
-        "Robo travieso",
-        "Bloqueo Kamikaze",
-        "Pase redirigido",
-        "Regate Duende escurridizo",
-        "Intercepción Alocada",
-        "Centro alocado",
-        "Centro aburrido",
-        "¡Te cache!",
-        "Aburrido juego",
-        "Finta malévola.",
-        "¡Nadie pasa del área!",
-        "Pase a un toque.",
-        "Regate Veloz.",
-        "¡No me interesa!",
-        "Regate en ángulo recto."
-    ],
+        normal: [
+            "Robo Travieso",
+            "Bloqueo Kamikaze",
+            "Pase Redirigido",
+            "Regate Duende Escurridizo",
+            "Intercepción Alocada",
+            "Centro Alocado",
+            "¡Te cache!",
+            "Aburrido juego",
+            "Finta Malévola",
+            "¡Nadie pasa del área!",
+            "Pase a un Toque",
+            "Regate veloz",
+            "¡No me interesa!",
+            "Regate en angulo recto",
+            "¡Impresionante!",
+            "Recuperación previa",
+            "Control Travieso",
+            "Ladrón Escurridizo",
+            "Asqueroso",
+            "Avance Travieso",
+            "Waos",
+            "Robo Sorpresivo",
+            "Pase Alocado"
+        ],
 
-    special: [
-        {
-            text: "¡Centro de Rabona cruzada!",
-            star: true
-        },
-
-        {
-            text: "Disparo Duende",
-            star: false
-        },
-
-        {
-            text: "Duo pervertido (Shidou)",
-            star: false
-        },
-
-        {
-            text: "Ataque Nueva Francia (Hugo, Loki)",
-            star: false
-        },
-
-        {
-            text: "Final Boss",
-            star: true
-        },
-
-        {
-            text: "No les damos ni un respiro (Hugo)",
-            star: false
-        },
-
-        {
-            text: "¡Marquemosle Juntos! (Shidou)",
-            star: false
-        },
-
-        {
-            text: "¡Impresionante! (Rin)",
-            star: false
-        },
-
-        {
-            text: "Los locos más locos (Shidou)",
-            star: false
-        }
-    ]
-},
+        special: [
+            {
+                text: "Disparo Duende",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo pervertido (Shidou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ataque Nueva Francia (Hugo, Loki)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "No les damos ni un respiro (Hugo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Marquemos juntos! (Shidou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Impresionante! (Rin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Los locos más locos (Shidou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate Duende Desatado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Sprint Inspirado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Centro de Rabona Cruzado",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Final Boss",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
 
 {
     id: "lorenzo",
     name: "Don Lorenzo",
 
     normal: [
-        "Regate Zombie.",
-        "Pase muerto viviente.",
-        "Fake Shot.",
-        "Marcaje de muerto viviente.",
-        "Amague Zombie.",
-        "Adiós x millones",
-        "Mareo con el balón",
-        "Trabajen Ubers (Barou)",
-        "Tranquilo gatito",
-        "Intercepción Zombie.",
-        "Control muerto viviente.",
-        "Guau Guau!",
-        "Análisis del valor.",
-        "Freno zombie.",
-        "Entrada Fuerte.",
-        "Paredes de empleados (Ubers)",
-        "Serie de pases de trabajadores."
-    ],
+            "Regate Zombie.",
+            "Pase muerto viviente.",
+            "Fake Shot.",
+            "Marcaje de muerto viviente.",
+            "Amague Zombie.",
+            "Adiós x millones",
+            "Mareo con el balón",
+            "Trabajen Ubers (Barou)",
+            "Tranquilo gatito",
+            "Intercepción Zombie.",
+            "Control muerto viviente.",
+            "Guau Guau!",
+            "Análisis del valor.",
+            "Freno zombie.",
+            "Entrada Fuerte.",
+            "Paredes de empleados (Ubers)",
+            "Serie de pases de trabajadores.",
+            "Pase mortífero",
+            "Entrada Muerta",
+            "Carrera zombie",
+            "Tambaleó Zombie",
+            "Pase Acrobático",
+            "Búsqueda de Hueso",
+        ],
 
     special: [
-        {
-            text: "Bloqueo Facial Zombie",
-            star: false
-        },
-
-        {
-            text: "Muerto viviente.",
-            star: false
-        },
-
-        {
-            text: "Combinación León x Zombie (Barou)",
-            star: false
-        },
-
-        {
-            text: "Duo de defensa de Ubers (Aiku)",
-            star: false
-        },
-
-        {
-            text: "Rebelión (Ubers)",
-            star: true
-        },
-
-        {
-            text: "Avance ladrón de dinero",
-            star: true
-        }
-    ]
+            {
+                text: "Bloqueo Facial Zombie",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Daaaah",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aparición Sorpresiva",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Intimidación Zombie",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Muerto viviente.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación León x Zombie (Barou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo de defensa de Ubers (Aiku)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Rebelión (Ubers)★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Avance ladrón de dinero★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3658,168 +4402,208 @@ const characters = [
     name: "Alexis Ness",
 
     normal: [
-        "Regate mágico",
-        "Intercepción fantasiosa",
-        "Centro Ilusorio",
-        "Danza de Hadas",
-        "Finta flexible.",
-        "Regate ágil flexible.",
-        "Cruzado perfecto.",
-        "Pase Attaboy.",
-        "Pase de fantasía.",
-        "Pase curvo.",
-        "Control Mágico",
-        "Mal chico.",
-        "Hacer tiempo.",
-        "Pase a un toque.",
-        "Carrera mágica."
-    ],
+            "Regate mágico",
+            "Intercepción fantasiosa",
+            "Centro Ilusorio",
+            "Danza de Hadas",
+            "Finta flexible.",
+            "Regate ágil flexible.",
+            "Cruzado perfecto.",
+            "Pase Attaboy.",
+            "Pase de fantasía.",
+            "Pase curvo.",
+            "Control Mágico",
+            "Mal chico.",
+            "Hacer tiempo.",
+            "Pase a un toque.",
+            "Carrera mágica.",
+        ],
 
     special: [
-        {
-            text: "Mago y Emperador (Kaiser)",
-            star: false
-        },
-
-        {
-            text: "¡Es el mejor gol que he visto en mi vida! (Kaiser)",
-            star: false
-        },
-
-        {
-            text: "Te odio (Isagi, Kaiser)",
-            star: false
-        },
-
-        {
-            text: "Hora Mágica.",
-            star: false
-        },
-
-        {
-            text: "Antiguo Pase mágico.",
-            star: false
-        },
-
-        {
-            text: "Intercepción Mágica.",
-            star: false
-        },
-
-        {
-            text: "Juego Imposible (Kaiser)",
-            star: false
-        },
-
-        {
-            text: "¡Pase rebelión!",
-            star: true
-        }
-    ]
+            {
+                text: "Mago y Emperador  (Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Es el mejor gol que he visto en mi vida! (Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Te odio (Isagi, Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Hora Mágica.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Antiguo Pase mágico.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Intercepción Mágica.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Juego Imposible (Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¡Pase rebelión!★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
-    id: "kaiser",
-    name: "Michael Kaiser",
+        id: "kaiser",
+        name: "Michael Kaiser",
 
-    normal: [
-        "Regate emperador.",
-        "Impacto Kaiser Caótico.",
-        "Intercepción soberana.",
-        "Finta pre impacto.",
-        "Lectura prematura.",
-        "Pared Emperador - Rey demonio (Isagi).",
-        "Volea del Kaiser.",
-        "Despeje de impacto.",
-        "Giro del Kaiser.",
-        "Freno prematuro.",
-        "Caño imperial.",
-        "Pase enemigo.",
-        "Kaiser Impact original.",
-        "Control Emperador.",
-        "Impacto Fijado.",
-        "Avance Imperial.",
-        "Impacto Magnus Imperfecto.",
-        "Cambio de ritmo.",
-        "Hora de la ejecución.",
-        "Entrada duo del Bastard (Isagi)"
-    ],
+        normal: [
+            "Regate emperador.",
+            "Impacto Kaiser Caótico.",
+            "Intercepción soberana.",
+            "Finta pre impacto.",
+            "Lectura prematura.",
+            "Pared Emperador - Rey demonio (Isagi).",
+            "Volea del Kaiser.",
+            "Despeje de impacto.",
+            "Giro del Kaiser.",
+            "Freno prematuro.",
+            "Caño imperial.",
+            "Pase enemigo.",
+            "Kaiser Impact original.",
+            "Control Emperador.",
+            "Impacto Fijado.",
+            "Avance Imperial.",
+            "Impacto Magnus Imperfecto.",
+            "Cambio de ritmo.",
+            "Hora de la ejecución.",
+            "Entrada duo del Bastard (Isagi)",
+            "Ladrón de escena",
+            "Defensa doble leída",
+            "Regate nuevo yo",
+            "Entrada Triunfal",
+            "Remate Obsesivo",
+            "Unidos al equipo",
+            "Metavisión",
+            "Tiro punto fijado",
+            "Movimiento del emperador",
+            "Cerdo de mierda",
+            "Remate relampago",
+            "Calma, Calma, Calma"
+        ],
 
-    special: [
-        {
-            text: "Impacto Magnus",
-            star: true
-        },
-
-        {
-            text: "Juego imposible (Ness)",
-            star: false
-        },
-
-        {
-            text: "Pase Magnus.",
-            star: false
-        },
-
-        {
-            text: "Te Odio (Ness, Isagi)",
-            star: false
-        },
-
-        {
-            text: "¡Es el mejor gol que he visto en mi vida! (Kaiser)",
-            star: false
-        },
-
-        {
-            text: "Mago y Emperador (Ness)",
-            star: false
-        },
-
-        {
-            text: "Impacto Kaiser Directo (Isagi)",
-            star: false
-        },
-
-        {
-            text: "Duo de bastardos (Noa)",
-            star: false
-        }
-    ]
-},
+        special: [
+            {
+                text: "Lucha mantenida",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Impacto Kaiser Desatado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Despeje del emperador",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Impacto Magnus super curvo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Renacimiento",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Juego imposible (Ness)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pase Magnus.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Te Odio (Ness, Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Es el mejor gol que he visto en mi vida! (Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mago y Emperador (Ness)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Impacto Kaiser Directo (Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo de bastardos (Noa)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Impacto Magnus",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
 
 {
     id: "igaguri",
     name: "Igaguri Gurimu",
 
     normal: [
-        "Entrada sucia.",
-        "Regate del Monje.",
-        "Pase milagroso.",
-        "Robo malicioso.",
-        "Avance provocador.",
-        "Intercepción sucia.",
-        "Monje y Dragón (Shidou)",
-        "Disparo Oportuno",
-        "Última oportunidad (Noa)"
-    ],
+            "Entrada sucia.",
+            "Regate del Monje.",
+            "Pase milagroso.",
+            "Robo malicioso.",
+            "Avance provocador.",
+            "Intercepción sucia.",
+            "Monje y Dragón (Shidou)",
+            "Disparo Oportuno",
+            "Última oportunidad (Noa)",
+        ],
 
     special: [
-        {
-            text: "Entrada salvadora.",
-            star: false
-        },
-
-        {
-            text: "Defensa Milagrosa",
-            star: true
-        },
-
-        {
-            text: "Sacrificio para ganar",
-            star: false
-        }
-    ]
+            {
+                text: "Entrada salvadora.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Sacrificio para ganar",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Defensa Milagrosa★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3827,29 +4611,30 @@ const characters = [
     name: "Kazuma Niou",
 
     normal: [
-        "Marcaje Cerrado.",
-        "Bloqueo Perro salvaje.",
-        "Bloqueo Ingles.",
-        "Entrada salvaje.",
-        "Reducción Salvaje."
-    ],
+            "Marcaje Cerrado.",
+            "Bloqueo Perro salvaje.",
+            "Bloqueo Ingles.",
+            "Entrada salvaje.",
+            "Reducción Salvaje.",
+        ],
 
     special: [
-        {
-            text: "Presion doberman",
-            star: true
-        },
-
-        {
-            text: "Centrales de Hierro (Aiku)",
-            star: false
-        },
-
-        {
-            text: "Muro de Hierro (Aiku, Teppei)",
-            star: false
-        }
-    ]
+            {
+                text: "Centrales de Hierro (Aiku)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Muro de Hierro (Aiku, Teppei)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Presion doberman★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3857,54 +4642,55 @@ const characters = [
     name: "Shuuto Sendou",
 
     normal: [
-        "Disparo estrella.",
-        "Pared del delantero de Japón.",
-        "Chilena de bloqueo defensivo.",
-        "Disparo estrella V2.",
-        "Barrida de la Hiena.",
-        "Estiramiento superestrella.",
-        "Pase al estrellato",
-        "¡Lucharé hasta lleno de calambres!",
-        "Sobrevivientes de Japón (Aiku)",
-        "Control superestrella",
-        "Pase al estrellato",
-        "Pase artillero.",
-        "Pase Preciso.",
-        "Análisis estadístico.",
-        "Relajada Estrella (Aiku)."
-    ],
+            "Disparo estrella.",
+            "Pared del delantero de Japón.",
+            "Chilena de bloqueo defensivo.",
+            "Disparo estrella V2.",
+            "Barrida de la Hiena.",
+            "Estiramiento superestrella.",
+            "Pase al estrellato",
+            "¡Lucharé hasta lleno de calambres!",
+            "Sobrevivientes de Japón (Aiku)",
+            "Control superestrella",
+            "Pase al estrellato",
+            "Pase artillero.",
+            "Pase Preciso.",
+            "Análisis estadístico.",
+            "Relajada Estrella (Aiku).",
+        ],
 
     special: [
-        {
-            text: "Pared Hiena x León (Barou)",
-            star: false
-        },
-
-        {
-            text: "Combinación artillería de Ubers (Barou)",
-            star: false
-        },
-
-        {
-            text: "Rebelión (Barou)",
-            star: true
-        },
-
-        {
-            text: "¡Sendou! (Aiku.",
-            star: false
-        },
-
-        {
-            text: "Bloqueo de la superestrella.",
-            star: false
-        },
-
-        {
-            text: "Cabeceo de la hiena",
-            star: false
-        }
-    ]
+            {
+                text: "Pared Hiena x León (Barou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación artillería de Ubers (Barou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Sendou! (Aiku.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Bloqueo de la superestrella.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cabeceo de la hiena",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Rebelión (Barou)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3912,28 +4698,29 @@ const characters = [
     name: "Nanase Nijiro",
 
     normal: [
-        "Pared ordinaria.",
-        "Intercepción Fiel.",
-        "Pase Rápido.",
-        "Carrera Ordinaria.",
-        "Regate Campesino de retención.",
-        "Robo Fiel.",
-        "Control ambidiestro.",
-        "Carrera Ordinaria.",
-        "Pared Ordinaria (Isagi)"
-    ],
+            "Pared ordinaria.",
+            "Intercepción Fiel.",
+            "Pase Rápido.",
+            "Carrera Ordinaria.",
+            "Regate Campesino de retención.",
+            "Robo Fiel.",
+            "Control ambidiestro.",
+            "Carrera Ordinaria.",
+            "Pared Ordinaria (Isagi)",
+        ],
 
     special: [
-        {
-            text: "Pase a dos piernas Fiel",
-            star: true
-        },
-
-        {
-            text: "Pared destructora (Rin).",
-            star: false
-        }
-    ]
+            {
+                text: "Pared destructora (Rin).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Pase a dos piernas Fiel★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3941,24 +4728,25 @@ const characters = [
     name: "Neru Teppei",
 
     normal: [
-        "Entrada en carrera.",
-        "Marcaje Veloz.",
-        "Bloqueo a alta velocidad.",
-        "Intercepción Rápida.",
-        "Carrera a alta velocidad."
-    ],
+            "Entrada en carrera.",
+            "Marcaje Veloz.",
+            "Bloqueo a alta velocidad.",
+            "Intercepción Rápida.",
+            "Carrera a alta velocidad.",
+        ],
 
     special: [
-        {
-            text: "Persecución A alta velocidad",
-            star: true
-        },
-
-        {
-            text: "Muro de Hierro (Aiku, Niou)",
-            star: false
-        }
-    ]
+            {
+                text: "Muro de Hierro (Aiku, Niou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Persecución A alta velocidad★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -3966,41 +4754,58 @@ const characters = [
     name: "Raichi Jingo",
 
     normal: [
-        "Entrada Sexy.",
-        "Carrera Bulldog.",
-        "Intercepción Sexy.",
-        "Oportunidad Sexy.",
-        "Pase segunda oportunidad.",
-        "Marca Obstinada.",
-        "Freno bulldog",
-        "Desvío Sexy.",
-        "Duelista Sexy.",
-        "Pase Bulldog.",
-        "Intercepción Bulldog.",
-        "Marcaje duo tiburón (Kurona)."
-    ],
+            "Entrada Sexy.",
+            "Carrera Bulldog.",
+            "Intercepción Sexy.",
+            "Oportunidad Sexy.",
+            "Pase segunda oportunidad.",
+            "Marca Obstinada.",
+            "Freno bulldog",
+            "Desvío Sexy.",
+            "Duelista Sexy.",
+            "Pase Bulldog.",
+            "Intercepción Bulldog.",
+            "Marcaje duo tiburón (Kurona).",
+            "¡¡Por fin es mi turno!!",
+            "Súper Carrera Sexy",
+            "¡Lo hicieron excelente!",
+            "¡¡Es falta arbi!!",
+            "Acosador Provocador",
+            "A donde vas!?",
+        ],
 
     special: [
-        {
-            text: "Marcaje Transportador",
-            star: true
-        },
-
-        {
-            text: "Bloqueo Bulldog.",
-            star: false
-        },
-
-        {
-            text: "Control Sexy.",
-            star: false
-        },
-
-        {
-            text: "Dupla defensiva del Bastard (Gagamaru)",
-            star: false
-        }
-    ]
+            {
+                text: "Bloqueo Bulldog.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Control Sexy.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡A sus servicios!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dupla defensiva del Bastard (Gagamaru)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Poderosa Frustración",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Marcaje Transportador★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4008,36 +4813,51 @@ const characters = [
     name: "Kurona Ranze",
 
     normal: [
-        "Regate Orbitante",
-        "Despeje tiburón",
-        "Paso Orbitante",
-        "Pared dos vs dos ¡Dos!",
-        "Marcaje Duo Tiburón (Raichi).",
-        "Intercepción de Órbita.",
-        "Control Planetario",
-        "Pase Tiburón.",
-        "Pase Curvado.",
-        "Estiramiento Tiburón.",
-        "Entrada Tiburón.",
-        "Pase Nuevo Tiburón."
-    ],
+            "Regate Orbitante",
+            "Despeje tiburón",
+            "Paso Orbitante",
+            "Pared dos vs dos ¡Dos!",
+            "Marcaje Duo Tiburón (Raichi).",
+            "Intercepción de Órbita.",
+            "Control Planetario",
+            "Pase Tiburón.",
+            "Pase Curvado.",
+            "Estiramiento Tiburón.",
+            "Entrada Tiburón.",
+            "Pase Nuevo Tiburón.",
+            "Duelo en el agua",
+            "Vamos ¡Vamos!",
+            "Carrera tiburón",
+            "Pase curvo ¡Curvo!",
+        ],
 
     special: [
-        {
-            text: "Disparo Mordida",
-            star: false
-        },
-
-        {
-            text: "Saltos Orbitantes.",
-            star: false
-        },
-
-        {
-            text: "Juego Planetario",
-            star: true
-        }
-    ]
+            {
+                text: "Disparo Mordida",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Saltos Orbitantes.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Presión de perros de Caza (Kurona)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada Agresiva",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Juego Planetario★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4045,44 +4865,60 @@ const characters = [
     name: "Gin Gagamaru",
 
     normal: [
-        "Zarpaso.",
-        "Tapada a una mano.",
-        "Pase largo del Oso.",
-        "Salvada rápida.",
-        "Pase al contraataque",
-        "Despeje cabeceó alto",
-        "Disparo último minuto.",
-        "Cabeceó del Oso",
-        "disparo del oso",
-        "Tacón Shot",
-        "Intercepción de tacón",
-        "Bloqueo En Picado.",
-        "Pase de Larga distancia.",
-        "Ese disparo no es nada nuevo.",
-        "Intercepción Del Oso."
-    ],
+            "Zarpaso.",
+            "Tapada a una mano.",
+            "Pase largo del Oso.",
+            "Salvada rápida.",
+            "Pase al contraataque",
+            "Despeje cabeceó alto",
+            "Disparo último minuto.",
+            "Cabeceó del Oso",
+            "disparo del oso",
+            "Tacón Shot",
+            "Intercepción de tacón",
+            "Bloqueo En Picado.",
+            "Pase de Larga distancia.",
+            "Ese disparo no es nada nuevo.",
+            "Intercepción Del Oso.",
+        ],
 
     special: [
-        {
-            text: "Bloqueo domabestias.",
-            star: true
-        },
-
-        {
-            text: "Bloqueo de tacón.",
-            star: false
-        },
-
-        {
-            text: "Cambio de posición",
-            star: true
-        },
-
-        {
-            text: "Dupla defensiva del Bastard.",
-            star: false
-        }
-    ]
+            {
+                text: "Bloqueo de tacón.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dupla defensiva del Bastard.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Veamos que tienes",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Salvada de último minuto",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Solo es una mera copia",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dios Guardian Nipón",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Bloqueo domabestias★.",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4090,43 +4926,54 @@ const characters = [
     name: "Niko Ikki",
 
     normal: [
-        "Defensa radar.",
-        "Entrada torre de control.",
-        "Pase rápido.",
-        "Area segura",
-        "Robo fácil",
-        "Intercepción Radar",
-        "Control desapercibido",
-        "Disparo escondido",
-        "Retención válida.",
-        "Control de Torre.",
-        "Despeje de control.",
-        "Destrozó de sueños.",
-        "Análisis Fijo.",
-        "Pase analítico."
-    ],
+            "Defensa radar.",
+            "Entrada torre de control.",
+            "Pase rápido.",
+            "Area segura",
+            "Robo fácil",
+            "Intercepción Radar",
+            "Control desapercibido",
+            "Disparo escondido",
+            "Retención válida.",
+            "Control de Torre.",
+            "Despeje de control.",
+            "Destrozó de sueños.",
+            "Análisis Fijo.",
+            "Pase analítico.",
+        ],
 
     special: [
-        {
-            text: "Bloqueo facial torre de control.",
-            star: false
-        },
-
-        {
-            text: "Lectura espacial.",
-            star: true
-        },
-
-        {
-            text: "Rebelión (Barou)",
-            star: true
-        },
-
-        {
-            text: "Plan de Ubers",
-            star: true
-        }
-    ]
+            {
+                text: "Bloqueo facial torre de control.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Fijado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Esto me hace sentir vivo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Lectura espacial★.",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Rebelión (Barou)★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Plan de Ubers★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4134,37 +4981,42 @@ const characters = [
     name: "Aryu Jyubei",
 
     normal: [
-        "Defensa glam.",
-        "Súper despeje Glam.",
-        "Cabeceó hermoso.",
-        "Juego antimasoquista.",
-        "Intercepción Glam.",
-        "Bloqueo Glam.",
-        "Pase Glam.",
-        "Pase sin control Glam."
-    ],
+            "Defensa glam.",
+            "Súper despeje Glam.",
+            "Cabeceó hermoso.",
+            "Juego antimasoquista.",
+            "Intercepción Glam.",
+            "Bloqueo Glam.",
+            "Pase Glam.",
+            "Pase sin control Glam.",
+            "Pase super alto glam",
+            "Bloqueo reducido Glam",
+            "Pose victoriosa",
+            "Alegría Glam",
+        ],
 
     special: [
-        {
-            text: "Defensa Judo",
-            star: true
-        },
-
-        {
-            text: "Bloqueo Salvador.",
-            star: false
-        },
-
-        {
-            text: "Super Cabezazo aéreo.",
-            star: false
-        },
-
-        {
-            text: "Combinación del Top (Rin)",
-            star: false
-        }
-    ]
+            {
+                text: "Bloqueo Salvador.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super Cabezazo aéreo.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación del Top (Rin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Defensa Judo★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4237,71 +5089,94 @@ const characters = [
     name: "Oliver Aiku",
 
     normal: [
-        "Bloqueo 80 Millones.",
-        "Disparo ex-delantero.",
-        "Bloqueo aéreo.",
-        "Despeje serpenteante.",
-        "Robo de apoyo.",
-        "Aumento de posibilidades.",
-        "Arrestada entrada policial.",
-        "Intimicdción del capitan.",
-        "Control Policial.",
-        "Marcaje Duro.",
-        "Pase Cabeza Dura.",
-        "Lectura Perfecta."
-    ],
+            "Bloqueo 80 Millones.",
+            "Disparo ex-delantero.",
+            "Bloqueo aéreo.",
+            "Despeje serpenteante.",
+            "Robo de apoyo.",
+            "Aumento de posibilidades.",
+            "Arrestada entrada policial.",
+            "Intimicdción del capitan.",
+            "Control Policial.",
+            "Marcaje Duro.",
+            "Pase Cabeza Dura.",
+            "Lectura Perfecta.",
+            "No tan rápido Ladrón",
+            "Reducción de posibilidades",
+            "Pase de Cabeza",
+            "Despeje cabeza dura",
+            "Emoción del capitán",
+            "Potente entrada policial",
+            "Llegaste Justo a tiempo",
+        ],
 
     special: [
-        {
-            text: "Estadistica en contra",
-            star: true
-        },
-
-        {
-            text: "Cachorro y Policía (Isagi).",
-            star: false
-        },
-
-        {
-            text: "Duo de defensa de Ubers (Lorenzo)",
-            star: false
-        },
-
-        {
-            text: "Entrada Salvadora.",
-            star: false
-        },
-
-        {
-            text: "Tregua del equipo.",
-            star: false
-        },
-
-        {
-            text: "Rebelión (Barou)",
-            star: true
-        },
-
-        {
-            text: "Egoista (Sae).",
-            star: false
-        },
-
-        {
-            text: "Muro de Hierro (Niou, Teppei)",
-            star: false
-        },
-
-        {
-            text: "Centrales de Hierro (Niou).",
-            star: false
-        },
-
-        {
-            text: "Ubers (Barou, Lorenzo, Aryu)",
-            star: false
-        }
-    ]
+            {
+                text: "Cachorro y Policía (Isagi).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo de defensa de Ubers (Lorenzo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada Salvadora.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tregua del equipo.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Emocion del capitán de Japón",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Somos débiles",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Egoista (Sae).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Muro de Hierro (Niou, Teppei)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Centrales de Hierro (Niou).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ubers (Barou  Lorenzo, Aryu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El Capitan Oliver Aiku",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Estadistica en contra★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Rebelión (Barou)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4309,65 +5184,86 @@ const characters = [
     name: "Rensuke Kunigami",
 
     normal: [
-        "Pase Heróico.",
-        "Disparo lejano.",
-        "Heroico cabeceó.",
-        "Robó al villano.",
-        "Regate brusco.",
-        "Aceleración heroica",
-        "Heroico desvío.",
-        "Control sobre la marcha",
-        "Pared Héroe X Mounstro. (Bachira)",
-        "Gracias por ese pase.",
-        "Intercepción Heroica.",
-        "Entrada Potente.",
-        "Cabezazo en Picada defensivo.",
-        "Tridente Perfecto (Reo, Chigiri)",
-        "Pase de espalda.",
-        "Finta Heroica.",
-        "Pase Marcaje Cerrado.",
-        "Regate Asesino.",
-        "Cabezazo doble torre.",
-        "Dupla del Bastard (Ness, Kaiser).",
-        "Duo en supervivencia (Reo)"
-    ],
+            "Pase Heróico.",
+            "Disparo lejano.",
+            "Heroico cabeceó.",
+            "Robó al villano.",
+            "Regate brusco.",
+            "Aceleración heroica",
+            "Heroico desvío.",
+            "Control sobre la marcha",
+            "Pared Héroe X Mounstro. (Bachira)",
+            "Gracias por ese pase.",
+            "Intercepción Heroica.",
+            "Entrada Potente.",
+            "Cabezazo en Picada defensivo.",
+            "Tridente Perfecto (Reo, Chigiri)",
+            "Pase de espalda.",
+            "Finta Heroica.",
+            "Pase Marcaje Cerrado.",
+            "Regate Asesino.",
+            "Cabezazo doble torre.",
+            "Dupla del Bastard (Ness, Kaiser).",
+            "Duo en supervivencia (Reo)",
+            "Avance Comodín",
+            "Inicio de marcaje.",
+            "Robo aliado",
+            "Punto Ideal",
+            "Cañonazo Explosivo",
+            "Control Heróico",
+            "Disparo de distancia Lejana",
+            "Lucha por el balón",
+            "Eres muy codicioso!",
+            "Presión combinada (Reo)",
+        ],
 
     special: [
-        {
-            text: "🃏¿Wild... Card?🃏",
-            star: false
-        },
-
-        {
-            text: "Pase antiheroe",
-            star: false
-        },
-
-        {
-            text: "Marcaje al villano",
-            star: true
-        },
-
-        {
-            text: "Combinacion del Bastard (Hiori y Isagi)",
-            star: false
-        },
-
-        {
-            text: "Despeje Heroico.",
-            star: false
-        },
-
-        {
-            text: "Disparo Sin Rotación.",
-            star: false
-        },
-
-        {
-            text: "Disparo de Zurda Poderosa.",
-            star: false
-        }
-    ]
+            {
+                text: "¿Wild... Card?",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pase antiheroe",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinacion del Bastard (Hiori y Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Firme Retención",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡¡¡Todos superados!!!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Despeje Heroico.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Sin Rotación.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de Zurda Poderosa.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Marcaje al villano★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4375,65 +5271,117 @@ const characters = [
     name: "Reo Mikage",
 
     normal: [
-        "Copia 1.",
-        "Copia 2.",
-        "Copia 3.",
-        "Regate Planetario.",
-        "Disparo dragón.",
-        "Regate numérico.",
-        "Despeje Policial.",
-        "Disparo ángulo ajustado.",
-        "Despeje gran ocasión.",
-        "Defensa camaleón",
-        "Regate ángulo recto",
-        "Disparo del 99%",
-        "Cabeceó heróico",
-        "Disparo giroscopio",
-        "Marcaje doberman",
-        "Entrada camaleón",
-        "Entrada deslizante",
-        "Robo camaleón",
-        "Retención camaleón",
-        "Tridente Perfecto (Chigiri, Kunigami)",
-        "Duo en supervivencia (Kunigami)",
-        "Disparo deslizante.",
-        "Tiro súper curvo.",
-        "Control camaleón.",
-        "Frenado rápido.",
-        "Amague con pase."
-    ],
+            "Copia 1.",
+            "Copia 2.",
+            "Copia 3.",
+            "Regate Planetario.",
+            "Disparo dragón.",
+            "Regate numérico.",
+            "Despeje Policial.",
+            "Disparo ángulo ajustado.",
+            "Despeje gran ocasión.",
+            "Defensa camaleón",
+            "Regate ángulo recto",
+            "Disparo del 99%",
+            "Cabeceó heróico",
+            "Disparo giroscopio",
+            "Marcaje doberman",
+            "Entrada camaleón",
+            "Entrada deslizante",
+            "Robo camaleón",
+            "Retención camaleón",
+            "Tridente Perfecto (Chigiri, Kunigami)",
+            "Duo en supervivencia (Kunigami)",
+            "Disparo deslizante.",
+            "Tiro súper curvo.",
+            "Control camaleón.",
+            "Frenado rápido.",
+            "Amague con pase.",
+            "Nuevo Control Camaleón",
+            "Pase Super Curvo",
+            "Remate Curvo",
+            "No te creas tanto animal",
+            "Pausa Fresca",
+            "Intercepción del Camaleón",
+        ],
 
     special: [
-        {
-            text: "Duo de ensueño (Nagi)",
-            star: false
-        },
-
-        {
-            text: "Doble ataque Bachira (Bachira)",
-            star: false
-        },
-
-        {
-            text: "Dupla del Hakuho (Nagi).",
-            star: false
-        },
-
-        {
-            text: "Tiro del camaleón",
-            star: true
-        },
-
-        {
-            text: "Combinación del futuro (Prince).",
-            star: false
-        },
-
-        {
-            text: "Copia perfecta",
-            star: true
-        }
-    ]
+            {
+                text: "Duo de ensueño (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate Corona Curvo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Desprecio del mejor del mundo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nucleo del tridente",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Choque idiota",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Juego por si mismo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro del 44",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El Camaleón del Manshine",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Robo Camaleón",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Itoshi",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Doble ataque Bachira (Bachira)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dupla del Hakuho (Nagi).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación del futuro (Prince).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Copia perfecta★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Tiro del camaleón★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4441,55 +5389,62 @@ const characters = [
     name: "Otoya Eita",
 
     normal: [
-        "Intercepción Ninja.",
-        "Robó Ninja.",
-        "Disparo calmado.",
-        "Regate Ninja",
-        "Pase sin control.",
-        "Regate Ninja.",
-        "Ninja Step.",
-        "Antiguo juego de Japón (Karasu y Chigiri)",
-        "Control Trasero.",
-        "Control Ninja.",
-        "Amague Victorioso.",
-        "Ataque Ninja.",
-        "Ataque Zigzag.",
-        "Robo ciego",
-        "Tiro Ninja.",
-        "Disparo Terrestre."
-    ],
+            "Intercepción Ninja.",
+            "Robó Ninja.",
+            "Disparo calmado.",
+            "Regate Ninja",
+            "Pase sin control.",
+            "Regate Ninja.",
+            "Ninja Step.",
+            "Antiguo juego de Japón (Karasu y Chigiri)",
+            "Control Trasero.",
+            "Control Ninja.",
+            "Amague Victorioso.",
+            "Ataque Ninja.",
+            "Ataque Zigzag.",
+            "Robo ciego",
+            "Tiro Ninja.",
+            "Disparo Terrestre.",
+            "Paso Sigiloso",
+        ],
 
     special: [
-        {
-            text: "Volea Ninja Paw Paw.",
-            star: false
-        },
-
-        {
-            text: "Pared del 3er y 4to (Karasu).",
-            star: false
-        },
-
-        {
-            text: "Nuevo juego de Japón (Karasu, Hiori)",
-            star: false
-        },
-
-        {
-            text: "Duo del Barcha de oro (Bachira).",
-            star: false
-        },
-
-        {
-            text: "Heraldo de la victoria",
-            star: true
-        },
-
-        {
-            text: "Tridente de robos (Himizu, Otoya, Karasu)",
-            star: true
-        }
-    ]
+            {
+                text: "Volea Ninja Paw Paw.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pared del 3er y 4to (Karasu).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nuevo juego de Japón (Karasu, Hiori)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo del Barcha de oro (Bachira).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Matchup Sorpresivo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Heraldo de la victoria★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Tridente de robos (Himizu, Otoya, Karasu)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4497,138 +5452,156 @@ const characters = [
     name: "Nagi Seishiro",
 
     normal: [
-        "Chilena con Amague.",
-        "Regreso a 0.",
-        "Intercepción de Tacón.",
-        "Regate con espalda.",
-        "Toque de vida.",
-        "Chilena motivada.",
-        "Control de tacón sorpresivo.",
-        "Disparo de volea.",
-        "Disparo Post control.",
-        "Control con Hombro",
-        "Nuevo Control de balón.",
-        "Disparo motivado.",
-        "Nuevo Juego creativo.",
-        "Disparo de Volea tumba reyes.",
-        "Elevación de Tacón.",
-        "Intercepción Exterior.",
-        "Control de cebo.",
-        "Ataque BreakDance.",
-        "Giro Trampa.",
-        "Pase sin control.",
-        "Aún no me quiero ir.",
-        "Disparo ángulo ajustado.",
-        "Duo del equipo V (Zantetsu)",
-        "Bloqueo Salvador.",
-        "Pared Jet de Muerte (Zantetsu)",
-        "Bloqueo Doble cabeza (Barou)",
-        "Punto Centrado.",
-        "Formula ganadora.",
-        "Disparo Sencillo."
-    ],
+            "Chilena con Amague.",
+            "Regreso a 0.",
+            "Intercepción de Tacón.",
+            "Regate con espalda.",
+            "Toque de vida.",
+            "Chilena motivada.",
+            "Control de tacón sorpresivo.",
+            "Disparo de volea.",
+            "Disparo Post control.",
+            "Control con Hombro",
+            "Nuevo Control de balón.",
+            "Disparo motivado.",
+            "Nuevo Juego creativo.",
+            "Disparo de Volea tumba reyes.",
+            "Elevación de Tacón.",
+            "Intercepción Exterior.",
+            "Control de cebo.",
+            "Ataque BreakDance.",
+            "Giro Trampa.",
+            "Pase sin control.",
+            "Aún no me quiero ir.",
+            "Disparo ángulo ajustado.",
+            "Duo del equipo V (Zantetsu)",
+            "Bloqueo Salvador.",
+            "Pared Jet de Muerte (Zantetsu)",
+            "Bloqueo Doble cabeza (Barou)",
+            "Punto Centrado.",
+            "Formula ganadora.",
+            "Disparo Sencillo.",
+            "Motivación Ganadora",
+            "Chispazo de Emoción",
+        ],
 
     special: [
-        {
-            text: "Disparo de muerte.",
-            star: false
-        },
-
-        {
-            text: "Doble toque de Pie a hombro.",
-            star: false
-        },
-
-        {
-            text: "Artilleria del Manshine (Agi)",
-            star: false
-        },
-
-        {
-            text: "Duo de sobrevivientes (Isagi)",
-            star: false
-        },
-
-        {
-            text: "Top 6 y Top 5 (Yukimiya)",
-            star: false
-        },
-
-        {
-            text: "Lucha contra tus demonios.",
-            star: false
-        },
-
-        {
-            text: "Disparo de Parkour (Zantetsu)",
-            star: false
-        },
-
-        {
-            text: "El mundo me está esperando.",
-            star: false
-        },
-
-        {
-            text: "¡Vamos Zantetsu! (Zantetsu)",
-            star: false
-        },
-
-        {
-            text: "Tridente del equipo V (Reo, Zantetsu)",
-            star: false
-        },
-
-        {
-            text: "Rey X Muerte (Barou)",
-            star: true
-        },
-
-        {
-            text: "Disparo de Volea con finta",
-            star: false
-        },
-
-        {
-            text: "Control de tacón y disparó.",
-            star: false
-        },
-
-        {
-            text: "Destronando al Rey (Isagi, Barou)",
-            star: false
-        },
-
-        {
-            text: "¡Finalmente llegó mi gran ocasión!",
-            star: false
-        },
-
-        {
-            text: "¿Maestro? (Prince)",
-            star: false
-        },
-
-        {
-            text: "Volea de 5 Fases",
-            star: true
-        },
-
-        {
-            text: "Duo de Ensueño (Reo)",
-            star: false
-        },
-
-        {
-            text: "Dupla de Hakuho (Reo)",
-            star: false
-        },
-
-        {
-            text: "★¡Ey... Reo, quiero jugar un poco más★",
-            star: true
-        }
-    ]
+            {
+                text: "Disparo de muerte.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Doble toque de Pie a hombro.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ego Encendido",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Artilleria del Manshine (Agi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nuevo Control",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Doble Intercepción (Loki)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo de sobrevivientes (Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Top 6 y Top 5 (Yukimiya)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lucha contra tus demonios.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de Parkour (Zantetsu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El mundo me está esperando.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Vamos Zantetsu! (Zantetsu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tridente del equipo V (Reo, Zantetsu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de Volea con finta",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Control de tacón y disparó.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Destronando al Rey (Isagi, Barou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Finalmente llegó mi gran ocasión!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¿Maestro? (Prince)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo de Ensueño (Reo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dupla de Hakuho (Reo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¡Ey... Reo, quiero jugar un poco más★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Rey X Muerte (Barou)★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Volea de 5 Fases★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4636,76 +5609,121 @@ const characters = [
     name: "Chigiri Hyoma",
 
     normal: [
-        "Aceleración Pantera.",
-        "Bloqueo Pantera roja.",
-        "Entrada veloz.",
-        "Centro a máxima velocidad.",
-        "Autopase.",
-        "Regate Zigzag.",
-        "Paredes Doble Jet (Zantetsu.)",
-        "Entrada deslizante",
-        "Pase rompe pierna.",
-        "Entrada de alto riesgo.",
-        "Finta alta velocidad",
-        "Antiguo Juego de Japón (Karasu, Otoya)",
-        "Tridente Perfecto (Kunigami, Reo)",
-        "Finta Sónica.",
-        "Robo a algo riesgo.",
-        "Disparo curvado.",
-        "Bloqueo en carrera.",
-        "Regate Media luna.",
-        "Ataque en carrera",
-        "Intercepción de 44",
-        "Paso acelerado.",
-        "Frenado rápido"
-    ],
+            "Aceleración Pantera.",
+            "Bloqueo Pantera roja.",
+            "Entrada veloz.",
+            "Centro a máxima velocidad.",
+            "Autopase.",
+            "Regate Zigzag.",
+            "Paredes Doble Jet (Zantetsu.)",
+            "Entrada deslizante",
+            "Pase rompe pierna.",
+            "Entrada de alto riesgo.",
+            "Finta alta velocidad",
+            "Antiguo Juego de Japón (Karasu, Otoya)",
+            "Tridente Perfecto (Kunigami, Reo)",
+            "Finta Sónica.",
+            "Robo a algo riesgo.",
+            "Disparo curvado.",
+            "Bloqueo en carrera.",
+            "Regate Media luna.",
+            "Ataque en carrera",
+            "Intercepción de 44",
+            "Paso acelerado.",
+            "Frenado rápido",
+            "Estiramiento de calambres",
+            "Entrada Curvada",
+            "Robo Pre-acción",
+            "La! La! La!",
+            "Control Pantera",
+            "Control Pantera V2",
+            "¡Mis piernas responden perfectamente!",
+            "Matchup",
+            "Disparo Veloz",
+            "Centro Curvo lejano",
+            "Disparo Mini Pantera",
+            "Disparo de Alto Nivel",
+            "Disparo de entrenamiento",
+            "Estoy justo detrás",
+        ],
 
     special: [
-        {
-            text: "Disparo 44° a la izquierda.",
-            star: false
-        },
-
-        {
-            text: "Aceleración rompe cadenas.",
-            star: false
-        },
-
-        {
-            text: "Disparo de finta doble Jet (Zantetsu)",
-            star: false
-        },
-
-        {
-            text: "Duo del equipo Z (Isagi)",
-            star: false
-        },
-
-        {
-            text: "Ofensiva Critica (Kunigami)",
-            star: false
-        },
-
-        {
-            text: "Entrada de muerte.",
-            star: false
-        },
-
-        {
-            text: "Acelera, Acelera y ¡Acelera!",
-            star: true
-        },
-
-        {
-            text: "El más rápido corredor de blue lock.",
-            star: false
-        },
-
-        {
-            text: "Isagi X Barou X Nagi X Chigiri (Isagi, Barou, Nagi)",
-            star: true
-        }
-    ]
+            {
+                text: "Disparo 44° a la izquierda.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Hacerse Destacar",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Avance Quebradiso",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aceleración Veloz",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Es mi turno",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Bloqueo Rapido",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aceleración rompe cadenas.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Parkour",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de finta doble Jet (Zantetsu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo del equipo Z (Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ofensiva Critica (Kunigami)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada de muerte.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Acelera, Acelera y ¡Acelera!★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "El más rápido corredor de blue lock.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Isagi X Barou X Nagi X Chigiri (Isagi, Barou, Nagi)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4713,93 +5731,129 @@ const characters = [
     name: "Barou Shoei",
 
     normal: [
-        "Regate Super tosco.",
-        "Intercepción Soberana.",
-        "Disparo lejana distancia.",
-        "Cabeceó del rey.",
-        "Robo Hambriento.",
-        "Disparo de acecho.",
-        "Entrada del Rey.",
-        "Elevación soberana.",
-        "Finta soberana.",
-        "Disparo ángulo elevado.",
-        "Regate de toque tosco",
-        "Cortado del rey.",
-        "Carrera Soberana.",
-        "Control de reinado.",
-        "Disparo Devorador.",
-        "Regate Súper Potente.",
-        "Bloqueo Real.",
-        "Control de doble toque.",
-        "Recorte Ofensivo.",
-        "Intimidación Real.",
-        "Disparo del león",
-        "Destruye Juego (Isagi).",
-        "Disparo de Punto ciego.",
-        "Te estaba esperando..."
-    ],
+            "Regate Super tosco.",
+            "Intercepción Soberana.",
+            "Disparo lejana distancia.",
+            "Cabeceó del rey.",
+            "Robo Hambriento.",
+            "Disparo de acecho.",
+            "Entrada del Rey.",
+            "Elevación soberana.",
+            "Finta soberana.",
+            "Disparo ángulo elevado.",
+            "Regate de toque tosco",
+            "Cortado del rey.",
+            "Carrera Soberana.",
+            "Control de reinado.",
+            "Disparo Devorador.",
+            "Regate Súper Potente.",
+            "Bloqueo Real.",
+            "Control de doble toque.",
+            "Recorte Ofensivo.",
+            "Intimidación Real.",
+            "Disparo del león",
+            "Destruye Juego (Isagi).",
+            "Disparo de Punto ciego.",
+            "Te estaba esperando...",
+        ],
 
     special: [
-        {
-            text: "Ataque Tinieblas.",
-            star: true
-        },
-
-        {
-            text: "Ataque Rey x Muerte (Nagi)",
-            star: false
-        },
-
-        {
-            text: "Superación del progidig (Nagi)",
-            star: false
-        },
-
-        {
-            text: "Dragon devorado (Karasu, Shidou)",
-            star: false
-        },
-
-        {
-            text: "combinación León X Zombie (Lorenzo)",
-            star: false
-        },
-
-        {
-            text: "Disparo de primera clase.",
-            star: false
-        },
-
-        {
-            text: "Pared rey X principe (Snuffy)",
-            star: false
-        },
-
-        {
-            text: "¡Muerte del más honrado!",
-            star: true
-        },
-
-        {
-            text: "Rebelión (Cualquiera de Ubers)",
-            star: true
-        },
-
-        {
-            text: "Pared Hiena X León (Sendou)",
-            star: false
-        },
-
-        {
-            text: "Combinación artillería de Ubers (Sendou)",
-            star: false
-        },
-
-        {
-            text: "Rey X Muerte",
-            star: true
-        }
-    ]
+            {
+                text: "Ataque Rey x Muerte (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Superación del progidig (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dragon devorado (Karasu, Shidou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "combinación León X Zombie (Lorenzo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de primera clase.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pared rey X principe (Snuffy)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pared Hiena X León (Sendou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación artillería de Ubers (Sendou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada Hambrienta (Rin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate Fútbol Americano",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Volea Hambrienta de León",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Eres muy blando",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ego Contra Ego",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super Recorte Bestial",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Decapitación",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Rey X Muerte★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Ataque Tinieblas.★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★¡Muerte del más honrado!★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Rebelión (Cualquiera de Ubers)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4807,74 +5861,92 @@ const characters = [
     name: "Bachira Meguru",
 
     normal: [
-        "Disparo de Volea abeja.",
-        "Arcoiris abeja.",
-        "¡Lalala!",
-        "Intercepción abeja.",
-        "Disparo de Rabona.",
-        "Regates creativos",
-        "Pase mounstroso",
-        "Pared mounstro x Sadico (Hiori)",
-        "Pared héroe x mounstro (Kunigami)",
-        "Pase a máxima potencia",
-        "Abeja veloz",
-        "Auto Pase Bachira.",
-        "Ruleta despertada",
-        "Bicicletas de cambio de ritmo.",
-        "Doble Duplo extendido.",
-        "Ofensiva solitaria.",
-        "Mareo con el balón",
-        "Disparo de trance",
-        "Elevación de Tacón",
-        "Finta Sónica.",
-        "Ruleta encadenada.",
-        "Ofensiva de Cebo (Rin)",
-        "Control de abeja.",
-        "Cruzado sin ver.",
-        "Movimiento fluido.",
-        "Disparo abeja desesperada.",
-        "Pase preciso.",
-        "Pase Inclinado.",
-        "Centro de cebo.",
-        "¡Vamos a bailar!"
-    ],
+            "Disparo de Volea abeja.",
+            "Arcoiris abeja.",
+            "¡Lalala!",
+            "Intercepción abeja.",
+            "Disparo de Rabona.",
+            "Regates creativos",
+            "Pase mounstroso",
+            "Pared mounstro x Sadico (Hiori)",
+            "Pared héroe x mounstro (Kunigami)",
+            "Pase a máxima potencia",
+            "Abeja veloz",
+            "Auto Pase Bachira.",
+            "Ruleta despertada",
+            "Bicicletas de cambio de ritmo.",
+            "Doble Duplo extendido.",
+            "Ofensiva solitaria.",
+            "Mareo con el balón",
+            "Disparo de trance",
+            "Elevación de Tacón",
+            "Finta Sónica.",
+            "Ruleta encadenada.",
+            "Ofensiva de Cebo (Rin)",
+            "Control de abeja.",
+            "Cruzado sin ver.",
+            "Movimiento fluido.",
+            "Disparo abeja desesperada.",
+            "Pase preciso.",
+            "Pase Inclinado.",
+            "Centro de cebo.",
+            "¡Vamos a bailar!",
+            "Disparo de Práctica",
+            "¡Riquísimo! (Lavinho)",
+            "Pase curvo en Picado",
+            "Pase Vengativo",
+            "Nueva elevación",
+            "¡Te dejare atrás con una ruleta!",
+            "Celebración de Abejita",
+        ],
 
     special: [
-        {
-            text: "Ginga X Mounstro",
-            star: false
-        },
-
-        {
-            text: "¡Bailemos Mounstro!",
-            star: true
-        },
-
-        {
-            text: "Combinación de Genios Geniales (Nagi)",
-            star: false
-        },
-
-        {
-            text: "Duo del Barcha de Oro (Otoya)",
-            star: false
-        },
-
-        {
-            text: "Doble ataque Bachira (Reo)",
-            star: false
-        },
-
-        {
-            text: "Abeja implacable.",
-            star: false
-        },
-
-        {
-            text: "Disparo Renacido.",
-            star: false
-        }
-    ]
+            {
+                text: "Ginga X Mounstro",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación de Genios Geniales (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo del Barcha de Oro (Otoya)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Doble ataque Bachira (Reo)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Abeja implacable.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Renacido.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super Tiro Mounstro Fintero",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Hola, Mounstro",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¡Bailemos Mounstro!★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4882,97 +5954,132 @@ const characters = [
     name: "Isagi Yoichi",
 
     normal: [
-        "Direct Shot V2.",
-        "Amague rompecabezas.",
-        "Back Heel Shot.",
-        "Cebo previsto.",
-        "Planeta confiable (Kurona).",
-        "Intercepción de piezas.",
-        "Pase rompecabezas.",
-        "Lefty Shot.",
-        "Bloqueo predecible.",
-        "Dupla del equipo Z (Bachira).",
-        "Intercepción rompecabezas V2.",
-        "Bicicletas al nacional.",
-        "Robo de espalda.",
-        "Nuevo rey (Barou).",
-        "Destruye Juego (Barou).",
-        "Pared Ordinaria (Nanase).",
-        "Entrada duo del Bastard (Kaiser).",
-        "El fútbol es divertido.",
-        "Mierda, Soy sorprendente.",
-        "Entrada Adaptativa.",
-        "La mejor pieza de gol.",
-        "Robo de espalda.",
-        "Defensa Adaptativa Sexy (Raichi).",
-        "¡Este gol es mío! (Rin, Shidou).",
-        "Juego de Lógica (Noa).",
-        "Destrozando Sueños.",
-        "Bloqueo de suerte."
-    ],
+            "Direct Shot V2",
+            "Amague rompecabezas",
+            "Back Heel Shot",
+            "Cebo previsto",
+            "Planeta confiable (Kurona)",
+            "Intercepción de piezas",
+            "Pase rompecabezas",
+            "Lefty Shot",
+            "Bloqueo predecible",
+            "Dupla del equipo Z (Bachira).",
+            "Intercepción rompecabezas V2.",
+            "Bicicletas al nacional.",
+            "Robo de espalda.",
+            "Nuevo rey (Barou)",
+            "Destruye Juego (Barou)",
+            "Pared Ordinaria (Nanase)",
+            "Entrada duo del Bastard (Kaiser)",
+            "El fútbol es divertido.",
+            "Mierda, Soy sorprendente.",
+            "Entrada Adaptativa.",
+            "La mejor pieza de gol.",
+            "Robo de espalda",
+            "Defensa Adaptativa Sexy (Raichi)",
+            "¡Este gol es mío! (Rin, Shidou)",
+            "Juego de Lógica (Noa)",
+            "Destrozando Sueños.",
+            "Bloqueo de suerte.",
+            "Remate de salto semi perfecto",
+            "Tiro Directo Frustrado",
+            "Finta Directa",
+            "Devorado tu disparo",
+            "Frustración agobiadora",
+        ],
 
     special: [
-        {
-            text: "Disparo de Volea adaptativa.",
-            star: false
-        },
-        {
-            text: "Double Gun.",
-            star: true
-        },
-        {
-            text: "Impacto Kaiser Directo (Kaiser).",
-            star: false
-        },
-        {
-            text: "Pase rompe imperios.",
-            star: false
-        },
-        {
-            text: "Pieza final ¡Suerte!.",
-            star: false
-        },
-        {
-            text: "¡¡¡Mátame entonces!!! (Yukimiya).",
-            star: true
-        },
-        {
-            text: "Impacto Kaiser Directo.",
-            star: false
-        },
-        {
-            text: "Reto al número 1.",
-            star: false
-        },
-        {
-            text: "Isagi X Barou X Nagi X Chigiri (Barou, Nagi, Chigiri).",
-            star: false
-        },
-        {
-            text: "Duo del equipo Z (Chigiri).",
-            star: false
-        },
-        {
-            text: "Duo Sobreviviente (Nagi).",
-            star: false
-        },
-        {
-            text: "Destronando al Rey (Barou, Nagi).",
-            star: false
-        },
-        {
-            text: "Cachorro y Policía (Aiku).",
-            star: false
-        },
-        {
-            text: "Te odio (Ness, Kaiser).",
-            star: false
-        },
-        {
-            text: "Dupla de oro del Bastard (Hiori).",
-            star: false
-        }
-    ]
+            {
+                text: "Disparo de Volea adaptativa",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Impacto Kaiser Directo (Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pase rompe imperios",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pieza final ¡Suerte!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Impacto Kaiser Directo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Reto al número 1",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Isagi X Barou X Nagi X Chigiri (Barou, Nagi, Chigiri)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo del equipo Z (Chigiri)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo Sobreviviente (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Destronando al Rey (Barou, Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cachorro y Policía (Aiku)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Te odio (Ness, Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dupla de oro del Bastard (Hiori)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Directo Cerrado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Robo de Suerte",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Sitio del mejor del mundo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Double Gun★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★¡¡¡Mátame entonces!!! (Yukimiya)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -4980,146 +6087,266 @@ const characters = [
     name: "Ryusei Shidou",
 
     normal: [
-        "Juegos previos.",
-        "Aceleración Dragón.",
-        "Picada explosiva.",
-        "Tiro con efecto invertido.",
-        "Disparo Explosivo V2.",
-        "Robó instintivo.",
-        "Selección Natural.",
-        "Tacón Shot.",
-        "Monje y Dragón (Igaguri).",
-        "Regate explosivo.",
-        "Regate excitante.",
-        "Control dragón.",
-        "Por fin es mi turno.",
-        "Pase en caída.",
-        "Disparo Lineal.",
-        "Disparo con efecto a alta velocidad.",
-        "Destrozó celular.",
-        "Remate dragón volador.",
-        "Corrida Espectacular."
-    ],
+            "Juegos previos",
+            "Aceleración Dragón",
+            "Picada explosiva",
+            "Tiro con efecto invertido",
+            "Disparo Explosivo V2",
+            "Robó instintivo",
+            "Selección Natural",
+            "Tacón Shot",
+            "Monje y Dragón (Igaguri)",
+            "Regate explosivo.",
+            "Regate excitante.",
+            "Control dragón.",
+            "Por fin es mi turno.",
+            "Pase en caída.",
+            "Disparo Lineal.",
+            "Disparo con efecto a alta velocidad.",
+            "Destrozó celular.",
+            "Remate dragón volador.",
+            "Corrida Espectacular.",
+            "Intercepción Alada",
+            "Taconazo imprevisto",
+            "Operación cascanueces",
+            "Volea Alada",
+            "Abre latas",
+        ],
 
     special: [
-        {
-            text: "¡Big Bang Drive!",
-            star: true
-        },
-        {
-            text: "¡Explosión de células!",
-            star: false
-        },
-        {
-            text: "Remate de cabeza dragón perverso (Charles).",
-            star: false
-        },
-        {
-            text: "Alianza de genios (Rin).",
-            star: false
-        },
-        {
-            text: "Dragon devorado (Karasu y Barou).",
-            star: false
-        }
-    ]
+            {
+                text: "¡Explosión de células!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duelo de suerte",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Que bien se siente estar libre",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¿¡Que haces DT de mierda!?",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Remate de cabeza dragón perverso (Charles).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Alianza de genios (Rin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dragon devorado (Karasu y Barou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¡Big Bang Drive!★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
-    id: "rin",
-    name: "Rin Itoshi",
+        id: "rin",
+        name: "Rin Itoshi",
 
-    normal: [
-        "Bloqueo Deslizante.",
-        "Rompedor de juego.",
-        "Tiro supercurvo.",
-        "Regate destructivo.",
-        "Rompe equilibrio.",
-        "Regate impredecible.",
-        "Disparo ajustado.",
-        "Pared Número 1 y campesino (Nanase).",
-        "Pase Backspin.",
-        "Entrada asesina.",
-        "Regate giratorio.",
-        "Tiro Mellizo (Isagi).",
-        "Tiro de corner preciso.",
-        "Regate Rompedor.",
-        "Lucha desenfrenada.",
-        "Vengan a matar.",
-        "Tiro contra 11.",
-        "Impulso destructivo.",
-        "Masacre.",
-        "Mueran.",
-        "Aniquilar.",
-        "Embestida asesina.",
-        "Nuevo Juguete.",
-        "Entrada mortífera.",
-        "Juego asesino.",
-        "Maestro y alumno (Loki).",
-        "Bastardo asesino."
-    ],
+        normal: [
+            "Bloqueo Deslizante.",
+            "Rompedor de juego.",
+            "Tiro supercurvo.",
+            "Regate destructivo",
+            "Rompe equilibrio.",
+            "Regate impredecible.",
+            "Disparo ajustado.",
+            "Pared Número 1 y campesino (Nanase).",
+            "Pase Backspin.",
+            "Entrada asesina.",
+            "Regate giratorio.",
+            "Tiro Mellizo (Isagi).",
+            "Tiro de corner preciso.",
+            "Regate Rompedor.",
+            "Lucha desenfrenada.",
+            "Vengan a matar",
+            "Tiro contra 11",
+            "Impulso destructivo",
+            "Masacre",
+            "Mueran",
+            "Aniquilar",
+            "Embestida asesina",
+            "Nuevo Juguete.",
+            "Entrada mortífera",
+            "Juego asesino",
+            "Maestro y alumno (Loki).",
+            "Bastardo asesino.",
+            "Desagradables.",
+            "Apuesta tu vida.",
+            "Predecible",
+            "Finta superior",
+            "Lectura precisa",
+            "Pase en picada",
+            "Pase acrobático",
+            "Disparo despreciable",
+            "¡Aún no acaba!",
+            "Nuevo nivel",
+            "Matchup",
+            "Destrozó de mierda",
+            "Regate preciso",
+            "Destrozó Veloz",
+            "Destrozó de Marca",
+            "Sorpresa pre ataque",
+            "Regate super curvo",
+            "Nuevo Remate Curvo",
+            "Volea individualista",
+            "Remate Otra vez!",
+        ],
 
-    special: [
-        {
-            text: "Disparo suicida rompe límites.",
-            star: false
-        },
-        {
-            text: "Destrozo Humillante.",
-            star: false
-        },
-        {
-            text: "Instintos destructivos.",
-            star: false
-        },
-        {
-            text: "Maldito Lunatico.",
-            star: false
-        },
-        {
-            text: "Combinación del top (Aryu).",
-            star: false
-        },
-        {
-            text: "Flow.",
-            star: true
-        },
-        {
-            text: "Vision destruida.",
-            star: true
-        }
-    ]
-},
+        special: [
+            {
+                text: "Disparo suicida rompe límites",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Defensa suicida",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Destruir.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Frenada de novato",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro Pase de Chilena",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo Egoista (Prince)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aceleración suicida",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate suicida",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nuevo rival",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada hambrienta (Barou)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Defensa desesperada",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de caza",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Destrozo Humillante.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Instintos destructivos.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Maldito Lunatico.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinación del top (Aryu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Emoción Provocada",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡¡Soy el número 1!!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Flow★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Vision destruida★",
+                star: true,
+                crossed: true
+            },
+        ]
+    },
 
 {
     id: "tokimitsu",
     name: "Aoshi Tokimitsu",
 
     normal: [
-        "Robó firme.",
-        "Fintas desesperadas.",
-        "Remate herbívoro.",
-        "Pase herbívoro.",
-        "Retención firme.",
-        "Pared de estamina.",
-        "Entrada a máxima potencia.",
-        "Bloqueo a potencia maxima."
-    ],
+            "Robó firme.",
+            "Fintas desesperadas.",
+            "Remate herbívoro.",
+            "Pase herbívoro.",
+            "Retención firme.",
+            "Pared de estamina.",
+            "Entrada a máxima potencia.",
+            "Bloqueo a potencia maxima",
+        ],
 
     special: [
-        {
-            text: "Asfixia de Proa quebradora.",
-            star: true
-        },
-        {
-            text: "Presencia Herbívora.",
-            star: false
-        },
-        {
-            text: "Reposición Herbívoro.",
-            star: false
-        }
-    ]
+            {
+                text: "Presencia Herbívora.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Reposición Herbívoro.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★ Asfixia de Proa quebradora.★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5127,48 +6354,67 @@ const characters = [
     name: "Kenyu Yukimiya",
 
     normal: [
-        "Regate Callejero V1.",
-        "Disparo Callejero giroscopio.",
-        "Robó rápido.",
-        "Bloqueo por el Lodo.",
-        "Cebo depredador.",
-        "Bloqueo en el Lodo.",
-        "Regate callejero V2.",
-        "Regate callejero V3.",
-        "Disparo súper rotatorio.",
-        "Avance giroscopio.",
-        "Regate estocada.",
-        "Pase estocada.",
-        "Perforación interna.",
-        "Duelo Pacífico."
-    ],
+            "Regate Callejero V1.",
+            "Disparo Callejero giroscopio.",
+            "Robó rápido.",
+            "Cebo depredador.",
+            "Bloqueo en el Lodo.",
+            "Regate callejero V2.",
+            "Regate callejero V3.",
+            "Disparo súper rotatorio.",
+            "Avance giroscopio",
+            "Regate estocada.",
+            "Pase estocada.",
+            "Perforación interna.",
+            "Duelo Pacífico.",
+            "Quietud y Aceleración",
+            "Pase Opuesto",
+            "Aceleración en Estocada",
+            "La Boba",
+        ],
 
     special: [
-        {
-            text: "Estocada Espada.",
-            star: false
-        },
-        {
-            text: "El apóstol de la victoria.",
-            star: false
-        },
-        {
-            text: "Carrera contra reloj.",
-            star: true
-        },
-        {
-            text: "Combinacion del Bastard (Isagi).",
-            star: false
-        },
-        {
-            text: "¡¡¡Mátame entonces!!! (Isagi).",
-            star: true
-        },
-        {
-            text: "Top 6 y Top 5 (Nagi).",
-            star: false
-        }
-    ]
+            {
+                text: "Estocada Espada.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "El apóstol de la victoria.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Combinacion del Bastard (Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Top 6 y Top 5 (Nagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Rafaga de espadas en espiral",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ataque Explosivo Combinado (Zantetsu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Carrera contra reloj★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★¡¡¡Mátame entonces!!! (Isagi)★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5176,23 +6422,85 @@ const characters = [
     name: "Asahi Naruhaya",
 
     normal: [
-        "Robó de espalda.",
-        "Intercepción Inesperada.",
-        "Bloqueo Última medida.",
-        "Pase superviviente.",
-        "Pared Lacayo-Rey (Barou)."
-    ],
+            "Robó de espalda.",
+            "Intercepción Inesperada.",
+            "Bloqueo Última medida.",
+            "Pase superviviente.",
+            "Pared Lacayo-Rey (Barou)",
+            "Robó Manecilla.",
+            "Entrada predestinada.",
+            "Pase cebo.",
+            "Marcaje del destino.",
+            "Control mecánico.",
+            "Juego Engranaje",
+            "Duelo de ego.",
+            "Presión Mecánica.",
+            "Persecución Engranaje.",
+            "Esa jugada les hundirá.",
+            "Cada Punto Estudiado.",
+            "Arrastrar al suelo.",
+            "Recuperación Tranquila.",
+            "Intercepción Manecilla.",
+            "Ajuste de Táctica.",
+        ],
 
     special: [
-        {
-            text: "Disparo Última esperanzas.",
-            star: true
-        },
-        {
-            text: "Presencia Escalofriante.",
-            star: false
-        }
-    ]
+            {
+                text: "Presencia Escalofriante.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Disparo Última esperanzas★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Ataque Bastión Francés (Cualquier francés)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Manecilla",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Super pase cebo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Obedece tu destino",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ataque Nueva Francia (Loki, Charles)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "No les damos ni un respiro (Charles).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Loco y arrogante (Loki)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Cambio de aptitud★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Bonjour★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5255,29 +6563,32 @@ const characters = [
     name: "Reiji Hiiragi",
 
     normal: [
-        "Regate leído.",
-        "Intercepción Tarot.",
-        "Control de lectura.",
-        "Regate imitado.",
-        "Pase sin reacción.",
-        "Ofensiva Critica (Nikko).",
-        "Juega Lentes (Zantetsu)."
-    ],
+            "Regate leído.",
+            "Intercepción Tarot.",
+            "Control de lectura.",
+            "Regate imitado.",
+            "Pase sin reacción.",
+            "Ofensiva Critica (Nikko).",
+            "Juega Lentes (Zantetsu)",
+        ],
 
     special: [
-        {
-            text: "Disparo de lectura del tarot.",
-            star: false
-        },
-        {
-            text: "Tridente de robos (Nikko, Zantetsu).",
-            star: false
-        },
-        {
-            text: "Lectura de tarot.",
-            star: true
-        }
-    ]
+            {
+                text: "Disparo de lectura del tarot.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tridente de robos (Nikko, Zantetsu)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Lectura de tarot★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5285,37 +6596,73 @@ const characters = [
     name: "Noel Noa",
 
     normal: [
-        "Enganche Cyborg.",
-        "Regate robot V1.",
-        "Regate Robot V2.",
-        "Entrada Lógica.",
-        "Bloqueo Lógico.",
-        "Intercepción Cyborg.",
-        "Control robótico.",
-        "Marcaje Cyborg.",
-        "Última oportunidad (Igaguri).",
-        "Juego desatado.",
-        "Finta robótica.",
-        "Presencia abrumante.",
-        "Juego de Lógica (Isagi).",
-        "Pásame el balón (Ness).",
-        "Marcaje lógico."
-    ],
+            "Enganche Cyborg.",
+            "Regate robot V1.",
+            "Regate Robot V2.",
+            "Entrada Lógica.",
+            "Bloqueo Lógico.",
+            "Intercepción Cyborg.",
+            "Control robótico.",
+            "Marcaje Cyborg.",
+            "Última oportunidad (Igaguri).",
+            "Juego desatado.",
+            "Finta robótica.",
+            "Presencia abrumante.",
+            "Juego de Lógica (Isagi).",
+            "Pásame el balón (Ness).",
+            "Marcaje lógico.",
+            "Piensa de forma Lógica.",
+            "Pase de Cabeza",
+            "Matchup",
+        ],
 
     special: [
-        {
-            text: "El mejor del mundo.",
-            star: true
-        },
-        {
-            text: "Pared Maestro-Alumno (Kaiser/Isagi).",
-            star: false
-        },
-        {
-            text: "Duo de bastardos (Kaiser).",
-            star: false
-        }
-    ]
+            {
+                text: "Pared Maestro-Alumno (Kaiser/Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Duo de bastardos (Kaiser)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Invencible Remate de Nivel Mundial",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pequeña Apuesta",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Rapidos y Precisos movimientos lógicos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lectura Lógica",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Caño del Mejor",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¿¡Que exige tu ego!?",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★El mejor del mundo★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5323,55 +6670,76 @@ const characters = [
     name: "Tabito Karasu",
 
     normal: [
-        "Entrada mediocre.",
-        "Regate del cuervo.",
-        "Marcaje sonso.",
-        "Retención del cuervo.",
-        "Cabeceó del cuervo.",
-        "Disparo Villano.",
-        "Ataque del 3ro y el 4to (Otoya).",
-        "Antiguo juego de Japón (Otoya, Chigiri).",
-        "Fijado mediocre.",
-        "Empuje mediocre.",
-        "Juego de manos sigiloso.",
-        "Picada bien adentro.",
-        "Ataque al mediocre."
-    ],
+            "Entrada mediocre.",
+            "Regate del cuervo.",
+            "Marcaje sonso.",
+            "Retención del cuervo.",
+            "Cabeceó del cuervo.",
+            "Disparo Villano.",
+            "Ataque del 3ro y el 4to (Otoya).",
+            "Antiguo juego de Japón (Otoya, Chigiri).",
+            "Fijado mediocre.",
+            "Empuje mediocre.",
+            "Juego de manos sigiloso.",
+            "Picada bien adentro.",
+            "Ataque al mediocre.",
+            "Dirección de Orquesta",
+            "Nuevo Sistema Ofensivo",
+            "Ataque Ampliado",
+        ],
 
     special: [
-        {
-            text: "Intercepción mediocre.",
-            star: true
-        },
-        {
-            text: "Pared del 3ero y 4to (Otoya).",
-            star: false
-        },
-        {
-            text: "Bloqueo Predictivo.",
-            star: false
-        },
-        {
-            text: "Disparo de análisis Frío.",
-            star: false
-        },
-        {
-            text: "Nuevo juego de Japón (Otoya Hiori).",
-            star: false
-        },
-        {
-            text: "Dragon devorado (Shidou y Barou).",
-            star: false
-        },
-        {
-            text: "Disparo Sadico (Hiori).",
-            star: false
-        },
-        {
-            text: "Tridente de robos (Himizu, Otoya).",
-            star: true
-        }
-    ]
+            {
+                text: "Pared del 3ero y 4to (Otoya).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Caida del Rey Demonio (Isagi)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Bloqueo Predictivo.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tridente Selectivo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo de análisis Frío.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nuevo juego de Japón (Otoya Hiori).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dragon devorado (Shidou y Barou).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Sadico (Hiori).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Tridente de robos (Himizu, Otoya).★",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "★Intercepción mediocre.★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5379,21 +6747,23 @@ const characters = [
     name: "Gen Fukaku",
 
     normal: [
-        "Intento de bloqueo.",
-        "Reacción prematura.",
-        "Lectura de tiro."
-    ],
+            "Intento de bloqueo.",
+            "Reacción prematura.",
+            "Lectura de tiro.",
+        ],
 
     special: [
-        {
-            text: "Bloqueo definitivo.",
-            star: true
-        },
-        {
-            text: "Suplente de cobre.",
-            star: false
-        }
-    ]
+            {
+                text: "Suplente de cobre.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Bloqueo definitivo.★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5401,29 +6771,32 @@ const characters = [
     name: "Dada Silva",
 
     normal: [
-        "Cabezazo Tanque.",
-        "Control pesado.",
-        "Pase súper pesado.",
-        "Intimidación Pesada.",
-        "Freno Pesado.",
-        "Intercepción Pesada.",
-        "Ofensiva Pesada."
-    ],
+            "Cabezazo Tanque.",
+            "Control pesado.",
+            "Pase súper pesado.",
+            "Intimidación Pesada.",
+            "Freno Pesado.",
+            "Intercepción Pesada.",
+            "Ofensiva Pesada.",
+        ],
 
     special: [
-        {
-            text: "Entrada Mundial (Luna, Loki, Blake, Pablo).",
-            star: false
-        },
-        {
-            text: "¿¡¡¡Enserio está es la tierra del sumo!!!?",
-            star: true
-        },
-        {
-            text: "Cabezazo Peso Pesado.",
-            star: false
-        }
-    ]
+            {
+                text: "Entrada Mundial (Luna, Loki, Blake, Pablo).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cabezazo Peso Pesado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★¿¡¡¡Enserio está es la tierra del sumo!!!?★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5431,29 +6804,32 @@ const characters = [
     name: "Adam Blake",
 
     normal: [
-        "Control Ingles.",
-        "Pase rápido.",
-        "Instinto Mujeriego.",
-        "Entrada del Mujeriego.",
-        "Disparo de carga.",
-        "Regate de alta resistencia.",
-        "Duo Tierno Mujeriego (Cavazos)."
-    ],
+            "Control Ingles.",
+            "Pase rápido.",
+            "Instinto Mujeriego.",
+            "Entrada del Mujeriego.",
+            "Disparo de carga.",
+            "Regate de alta resistencia.",
+            "Duo Tierno Mujeriego (Cavazos).",
+        ],
 
     special: [
-        {
-            text: "Disparo del goleador mujeriego.",
-            star: true
-        },
-        {
-            text: "Entrada Mundial (Luna, Loki, Silva, Pablo).",
-            star: false
-        },
-        {
-            text: "Fuck You.",
-            star: false
-        }
-    ]
+            {
+                text: "Entrada Mundial (Luna, Loki, Silva, Pablo).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Fuck You.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Disparo del goleador mujeriego★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5461,29 +6837,31 @@ const characters = [
     name: "Pablo Cavazos",
 
     normal: [
-        "Regate tierno.",
-        "Entrada deslizante.",
-        "Intercepción baja.",
-        "Juego de clase mundial.",
-        "Disparo Tierno.",
-        "Pase de Tacón arcoiris.",
-        "Pase Arcoiris.",
-        "Análisis Arcoiris.",
-        "Duo Tierno Mujeriego (Blake).",
-        "Tacón arcoiris.",
-        "Tierno Control."
-    ],
+            "Regate tierno.",
+            "Entrada deslizante.",
+            "Intercepción baja.",
+            "Juego de clase mundial.",
+            "Disparo Tierno.",
+            "Pase de Tacón arcoiris.",
+            "Pase Arcoiris.",
+            "Análisis Arcoiris.",
+            "Duo Tierno Mujeriego (Blake).",
+            "Tacón arcoiris.",
+            "Tierno Control.",
+        ],
 
     special: [
-        {
-            text: "Super tiro libre mundial.",
-            star: true
-        },
-        {
-            text: "Entrada Mundial (Luna, Loki, Silva, Cavazos).",
-            star: false
-        }
-    ]
+            {
+                text: "Entrada Mundial (Luna, Loki, Silva, Cavazos).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Super tiro libre mundial★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5491,45 +6869,65 @@ const characters = [
     name: "Innocent Onazi",
 
     normal: [
-        "Disparo Onazi.",
-        "Control Nigeriano.",
-        "Pase acrobático.",
-        "Disparo Primitivo.",
-        "¡Buenas (X) Somos (X)!",
-        "Pase de tacón.",
-        "Bloqueo facial Onazi.",
-        "Intercepción Primitiva.",
-        "Tiro Onazi v2.",
-        "Regate Nigeriano.",
-        "Ataque Zigzag.",
-        "Volea Nigeriana.",
-        "Regate Onazi.",
-        "Marcaje nigeriano.",
-        "Luz de esperanza."
-    ],
+            "Disparo Onazi.",
+            "Control Nigeriano.",
+            "Pase acrobático.",
+            "Disparo Primitivo.",
+            "¡Buenas (X) Somos (X)!",
+            "Pase de tacón.",
+            "Bloqueo facial Onazi.",
+            "Intercepción Primitiva.",
+            "Tiro Onazi v2.",
+            "Regate Nigeriano.",
+            "Ataque Zigzag.",
+            "Volea Nigeriana.",
+            "Regate Onazi.",
+            "Marcaje nigeriano.",
+            "Luz de esperanza.",
+        ],
 
     special: [
-        {
-            text: "Disparo del cazador primitivo.",
-            star: true
-        },
-        {
-            text: "Futbol familiar (Kuso, Oboabona, Bello).",
-            star: false
-        },
-        {
-            text: "Pared Hermano mayor- Hermano menor.",
-            star: false
-        },
-        {
-            text: "Mellizo Primitivo (Ochado).",
-            star: false
-        },
-        {
-            text: "Vulture Shot.",
-            star: false
-        }
-    ]
+            {
+                text: "Futbol familiar (Kuso, Oboabona, Bello).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pared Hermano mayor- Hermano menor.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mellizo Primitivo (Ochado).",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Vulture Shot",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Potente Ataque Nigeriano",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Nuevo Ego",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Presa Vuelta Cazador",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Disparo del cazador primitivo.★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -5537,31 +6935,48 @@ const characters = [
     name: "Agi",
 
     normal: [
-        "Control medicinal.",
-        "Recepción médica.",
-        "Enfermedad incurable.",
-        "Diagnóstico Médico.",
-        "Tratamiento.",
-        "Lectura médica.",
-        "Juego Inglés.",
-        "Lectura crítica.",
-        "Disparo medicinal."
-    ],
+            "Control medicinal.",
+            "Recepción médica.",
+            "Enfermedad incurable.",
+            "Diagnóstico Médico.",
+            "Tratamiento.",
+            "Lectura médica.",
+            "Juego Inglés.",
+            "Lectura crítica.",
+            "Disparo medicinal.",
+            "Pase de Pecho",
+            "Recepción Corporal",
+            "Recepción del Cero al Uno.",
+            "Marcaje al As",
+        ],
 
     special: [
-        {
-            text: "Super pase acrobático.",
-            star: false
-        },
-        {
-            text: "Artilleria del Manshine (Nagi).",
-            star: false
-        },
-        {
-            text: "Rebelion Medica.",
-            star: true
-        }
-    ]
+            {
+                text: "Super pase acrobático.",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aun no voy a rematar",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate Evolución",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Fijado de Cebo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "★Rebelion Medica.★",
+                star: true,
+                crossed: true
+            },
+        ]
 },
 
 {
@@ -6181,6 +7596,1044 @@ const characters = [
     ]
 },
     
+
+{
+    id: "teddy-knight",
+    name: "Teddy Knight",
+
+    normal: [
+        "Recorte V1",
+        "Inicio de enfrentamiento",
+        "Pase marioneta",
+        "Recorte V2",
+        "Sacrificio por el equipo",
+        "Remate curvo marioneta",
+        "Blocaje de equipo cerrado",
+        "Entrada marioneta",
+        "Bloqueo marioneta",
+        "Regate Punzante",
+        "Dupla de Oro Inglesa (Lockheart)",
+        "Los voy a matar a todos",
+        "Regate Intocable",
+        "Choque Helado",
+        "Bicicletas Marioneta",
+        "Regate ángulos rectos",
+        "Estocada Directa",
+        "Del uno al infinito",
+        "Mi mejor Marioneta (Fox)",
+        "Estás arruinando todo (Agi)",
+    ],
+
+    special: [
+        {
+            text: "Regate super estocada",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "Defensa duo ingles (LockHeart)",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "Regate Super Ángulo Recto",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "Pase Marioneta sin Ego",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "Soy una Marioneta",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "Remate Espada",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "Pase Acrobático",
+            star: false,
+            crossed: true
+        },
+        {
+            text: "★Infinito de Inglaterra★",
+            star: true,
+            crossed: true
+        },
+    ]
+},
+
+{
+        id: "aiden",
+        name: "Aiden Froste",
+
+        normal: [
+            "Remate cazaosos",
+            "Regate Aurora",
+            "Presentación del delantero estrella",
+            "¡Apartaos de mi camino!",
+            "Apoyo bestial",
+            "Intercepción egoísta",
+            "Rivalidad del Raimon (Kevin)",
+            "Caza osos x Princesa (Bunny)",
+            "Es mi turno",
+            "Juego egoísta",
+            "Choque desequilibrante",
+            "Intercepción del cazador osos",
+            "Ese balón es mío",
+            "Aparición del cazador",
+            "Chat congelando",
+            "Balón galgo"
+        ],
+
+        special: [
+            {
+                text: "Frente frío (Shawn)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Hermanos Froste (Shawn)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ventisca Guiverno (Kevin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cazador de osos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Verdadero Vendaval Eterno",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Embestida Asesina",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tiro mata osos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Intimidación del cazaosos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tridente del Alpino (Shawn y Kevin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ventisca Triple (Shawn y Bunny)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lanza nórdica(Shawn)",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Cruz del infierno heráldico",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "paolo",
+        name: "Paolo Bianchi",
+
+        normal: [
+            "Recorte Italiano",
+            "Cambio de Estrategia",
+            "Descenso Meteoro",
+            "Toque solitario",
+            "¡No Frenarán mí Tiro!",
+            "Control Napolitano",
+            "Asalto a Cartago",
+            "Memento morí , Memento viviré",
+            "Aut Viam Inveniam Aut faciam"
+        ],
+
+        special: [
+            {
+                text: "Il Vero Saltarello",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tarantela defensiva",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate de Fútbol Mundial",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Disparo Meteoro Blanco",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Soy Paolo Bianchi , el Meteoro Blanco Italiano",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Despliegue del Meteoro Blanco",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Contrataaque Catenaccio",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "markevans",
+        name: "Mark Evans",
+
+        normal: [
+            "Mano celestial",
+            "Mano mágica",
+            "Despeje de fuego",
+            "Despeje explosivo",
+            "Reacción al último segundo",
+            "Robo Testarudo",
+            "Remate desesperado",
+            "Mano Celestial Doble",
+            "Pase de la determinación",
+            "Despeje determinado",
+            "¡Aún podemos!",
+            "¡Mía, la tengo!",
+            "¡No me importa el riesgo!",
+            "¡Lo derrotaremos!",
+            "¡Ay ay, mi cara!",
+            "Lágrimas de determinación"
+        ],
+
+        special: [
+            {
+                text: "Súper puño Invencible",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Puño celestial",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Puño de furia",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Megamanos mágicas",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Parada celestial",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mano Omega",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cabezazo Gigatón",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mano divina",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mágico gigante Grandius",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mano de diamante",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mano Gigante Grandius",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "jude",
+        name: "Jude Sharp",
+
+        normal: [
+            "Remate Combinado (Erik)",
+            "Pingüino Emperador N°2 (Axel y Erik)",
+            "Intercepción Analítica",
+            "Regate Imperial",
+            "Elevada del Emperador",
+            "Remate combinado (Axel)",
+            "Quebra Defensa",
+            "Presentación Real",
+            "Superioridad del Emperador",
+            "No seas tonto"
+        ],
+
+        special: [
+            {
+                text: "Hasta la vista",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tornado oscuro",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Zona mortal",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Frustración del Emperador",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Primera Leyenda (Axel)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Chilena de pingüino",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Triángulo letal triturador (Eliot y Caleb)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tridente legendario del Raimon (Axel y Mark)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ruptura relámpago CG (Mark y Axel)",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "archer",
+        name: "Archer Hawkins",
+
+        normal: [
+            "Remate del halcón",
+            "Flecha huracán",
+            "Envío del halcón",
+            "Amague accidental del novato",
+            "Tiro del Hawkins"
+        ],
+
+        special: [
+            {
+                text: "Bloqueo del vacío",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Halcón x Tigre (Austin)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Capitán x Ex pandillero (Mark)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Intercepción facial de rebote",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Despeje del halcón",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Despertar futbolístico de Archer Hawkins",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "axel",
+        name: "Axel Blaze",
+
+        normal: [
+            "Tornado de fuego terrestre",
+            "Llama en ascendencia",
+            "Entrada de llamas",
+            "Sombrero que quema",
+            "Robo rápido",
+            "Remate combinado de fuego (Jude)",
+            "Barrida del delantero de fuego",
+            "Rompe bloqueos",
+            "Súper relámpago (Mark)",
+            "Fuego Olímpico",
+            "Finta Llameante",
+            "Tacón de Fuego",
+            "Círculo en llamas"
+        ],
+
+        special: [
+            {
+                text: "Entrada del 10",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Regate ígneo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tormenta de fuego",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Helice Dinamita",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Fuego máximo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Tempestad del Fuego Explosivo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cortafuegos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Torbellino de fuego",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Último recurso",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "gabriel",
+        name: "Gabriel García",
+
+        normal: [
+            "Quite Deslizante",
+            "Pase de Quite",
+            "Doble Escudo del Raimon (JP)",
+            "Emboscada RG (Ricardo)",
+            "Entrada Doble (Ricardo)",
+            "Fervor Inquebrantable",
+            "Jungla profunda",
+            "Pasos de neblina"
+        ],
+
+        special: [
+            {
+                text: "Quite de Orleans",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada con contraataque",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Guia Divina",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Niebla Mística",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "EG Guerra Brunilda",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Cruz del Sur",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Neblina cazadora (Aito)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Estandarte de Valquiria",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "zanark",
+        name: "Zanark Avalonic",
+
+        normal: [
+            "Coz 3",
+            "Corte Mágico",
+            "Superelástico",
+            "Embestida del Todopoderoso",
+            "Tiro Amasado",
+            "Remolino Ígneo",
+            "Regate brusco"
+        ],
+
+        special: [
+            {
+                text: "Remate poderoso",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "¡Quítate que paso!",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Principe del Plano Astral Zodíaco",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Muy divertido, sois muy divertidos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Arremetida Zodiacal",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Caida Planetaria",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Miximax trans Huracán Z",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Soy Todopoderoso Ultra",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "tezcat",
+        name: "Tezcat",
+
+        normal: [
+            "Salto dimensional",
+            "Mírame mírame",
+            "Adelante, me aburrí",
+            "Pizpaz",
+            "El Ojo del Huracán",
+            "Demasiado Lento",
+            "Manifestación Oscura",
+            "¿Eres Digno de Enfrentarnos?",
+            "¿Puedes o no Puedes?",
+            "Esto, Esto es Divertido",
+            "Confrontación Redimida",
+            "Giro Oscuro",
+            "Paso Oscuro",
+            "Duo Angel x Oscuridad",
+            "La Aurora (Byron)"
+        ],
+
+        special: [
+            {
+                text: "Señor Oscuro, Azote Negro",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Zero Magnus (Bai Long)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Defensa de los mejores (Bai Long)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Balon guiado",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Hacha del Azote Negro",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Oscuridad Absoluta",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "njord",
+        name: "Njord Snio",
+
+        normal: [
+            "Avalancha Helada",
+            "Sentado y Cooperando",
+            "Skateboarding the Ice",
+            "Redirección Helada",
+            "Ice Dribbling",
+            "Intercepción Helada",
+            "Resbalón de Hielo",
+            "Camino de Hielo",
+            "Tiro Sobre Marca"
+        ],
+
+        special: [
+            {
+                text: "Regate feroz",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ventisca Eterna",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Chione, reina de la nieve",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Estampida en línea (2 más)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aullido de lobo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Ángel de nieve",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lanza de carámbanos",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+    {
+        id: "ricardo",
+        name: "Ricardo Di Rigo",
+
+        normal: [
+            "Visto y no visto",
+            "Clave de sol",
+            "Virtuoso",
+            "Entrada doble (Gabriel)",
+            "Volea de la desesperanza",
+            "Pasos aéreos",
+            "Intercepción del contragolpe",
+            "Cambio de compás",
+            "Emboscada RG (Gabriel)",
+            "Doble Sincopa",
+            "Salto Cromático"
+        ],
+
+        special: [
+            {
+                text: "Nota fantasma",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lluvia de Azufre (Victor)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Director Magister",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Virtuoso Volcánico",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Pasion del capitán Di Rigo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Triple amenaza (Víctor y Arion)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Movimientos armónicos",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Asistencia de armonía",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "shawn",
+        name: "Shawn Frost",
+
+        normal: [
+            "Finta de nieve",
+            "Ventisca Eterna",
+            "Regate aurora",
+            "Ciclón",
+            "Barrida de lado a lado",
+            "Corte giratorio",
+            "Vuestra velocidad no es nada"
+        ],
+
+        special: [
+            {
+                text: "Aullido de Lobo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Rompehielos",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Hermanos Frosts (Aiden)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Fuego Cruzado (Axel)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Lanza Gélida",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
+    {
+        id: "bai-long",
+        name: "Bai Long",
+
+        normal: [
+            "Fuera de mi vista",
+            "Mejor come polvo",
+            "Regate supersónico",
+            "No eres suficiente",
+            "Rizo de Dragón",
+            "Proyectil de Ozono",
+            "Pingüino Emperador N°2 (Caleb y Lancer)",
+            "Pase Dragon",
+            "Dragon Ascendente",
+            "Presa del Dragón",
+            "Regate Draconico"
+        ],
+
+        special: [
+            {
+                text: "Dragon Heráldico, Guiverno Blanco",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Zero Magnus (Tezcat)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Defensa de los mejores (Tezcat)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Fuerza Colosal",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Aliento Blanco",
+                star: true,
+                crossed: true
+            },
+            {
+                text: "Ultimate Dragon Combo",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+    {
+        id: "byron",
+        name: "Byron Love",
+
+        normal: [
+            "Apisonadora",
+            "Flecha Divina",
+            "Tiro de advertencia",
+            "Regate supersónico",
+            "Himno de atenea",
+            "Remate celestial",
+            "La Aurora (Tezcat)",
+            "Dúo Ángel x Oscuridad (Tezcat)",
+            "Elevación Angelical"
+        ],
+
+        special: [
+            {
+                text: "El poder de un Dios",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Dúo improvisado (Axel)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Trio de Corea (Torch y Gazelle)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Omnisaburia divina",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Remate caótico (Torch y Gazelle)",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+    {
+        id: "darren",
+        name: "Darren LaChance",
+
+        normal: [
+            "Mano mágica",
+            "Despeje de fuego",
+            "Despeje explosivo",
+            "Reacción a último momento",
+            "Mano infinitas incompletas",
+            "¡No Puedo Perder!",
+            "Demostración Ante el Maestro"
+        ],
+
+        special: [
+            {
+                text: "Maestro x alumno (Mark)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mano celestial V",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Atrapada sencilla",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Defensa dual (Mark)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Manos infinitas",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Mano diabólica",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+    {
+        id: "goldie",
+        name: "Goldie Lemmon",
+
+        normal: [
+            "Pasos aéreos",
+            "Tornado de fuego DD (Compañero random)",
+            "Pase de confianza",
+            "Gol contra la desesperanza",
+            "Despeje despreocupado",
+            "Tiro amasado",
+            "Corte Masa",
+            "Disminución pegapasta",
+            "Pase masilla"
+        ],
+
+        special: [
+            {
+                text: "Tornado de fuego DT (Victor y Arion)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Entrada por sorpresa",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Booqueo perseverante",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Guerrera del amanecer, Amaterasu",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Flecha de alba",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+    {
+        id: "heath",
+        name: "Heath Moore",
+
+        normal: [
+            "¡Guarda la espalda!",
+            "Duelo de caballeros",
+            "Regate del emperador táctico",
+            "Punta de la espada",
+            "Espada y escudo",
+            "Estocada real",
+            "Velo luminoso"
+        ],
+
+        special: [
+            {
+                text: "Grid Omega",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Campo explosivo",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Emperador y Bastón (Lucas)",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Marcaje al hombre",
+                star: false,
+                crossed: true
+            },
+            {
+                text: "Grid Omega 2.0",
+                star: true,
+                crossed: true
+            }
+        ]
+    },
+
 ];
 
 
@@ -6347,59 +8800,194 @@ function escapeHTML(value) {
 
 
 /* =========================================================
+   PERSONAL CHECKLIST — LOCAL TO THIS DEVICE
+   ========================================================= */
+
+const PERSONAL_PROGRESS_KEY = "characterRequirementsProgress_v1";
+let pendingSkillAction = null;
+
+function getPersonalProgress() {
+    try {
+        return JSON.parse(localStorage.getItem(PERSONAL_PROGRESS_KEY) || "{}");
+    } catch (error) {
+        console.warn("No se pudo leer el progreso local.", error);
+        return {};
+    }
+}
+
+function isSkillCompleted(skillId) {
+    return getPersonalProgress()[skillId] === true;
+}
+
+function saveSkillProgress(skillId, completed) {
+    const progress = getPersonalProgress();
+
+    if (completed) {
+        progress[skillId] = true;
+    } else {
+        delete progress[skillId];
+    }
+
+    try {
+        localStorage.setItem(PERSONAL_PROGRESS_KEY, JSON.stringify(progress));
+        return true;
+    } catch (error) {
+        console.error("No se pudo guardar el progreso en este dispositivo.", error);
+        return false;
+    }
+}
+
+function ensureProgressDialog() {
+    if (document.querySelector("#personal-progress-dialog")) return;
+
+    const dialog = document.createElement("div");
+    dialog.id = "personal-progress-dialog";
+    dialog.className = "progress-dialog-backdrop";
+    dialog.innerHTML = `
+        <section class="progress-dialog" role="dialog" aria-modal="true" aria-labelledby="progress-dialog-title">
+            <div class="progress-dialog-orb"><i class="fa-solid fa-list-check"></i></div>
+            <span class="progress-dialog-eyebrow">PERSONAL PROGRESS</span>
+            <h2 id="progress-dialog-title">¿Completaste este requisito?</h2>
+            <p class="progress-dialog-question">¿Deseas marcarlo como listo en tu dispositivo?</p>
+            <div class="progress-dialog-skill" id="progress-dialog-skill"></div>
+            <div class="progress-dialog-actions">
+                <button type="button" class="progress-dialog-cancel" data-progress-cancel>Ahora no</button>
+                <button type="button" class="progress-dialog-confirm" data-progress-confirm>
+                    <i class="fa-solid fa-check"></i> Sí, marcar como listo
+                </button>
+            </div>
+            <span class="progress-dialog-footnote"><i class="fa-solid fa-lock"></i> Tu progreso es privado y se guarda solo aquí.</span>
+        </section>
+    `;
+    document.body.appendChild(dialog);
+
+    dialog.addEventListener("click", event => {
+        if (event.target === dialog || event.target.closest("[data-progress-cancel]")) {
+            closeProgressDialog();
+        }
+
+        if (event.target.closest("[data-progress-confirm]")) {
+            if (!pendingSkillAction) return;
+
+            const { skillId, completed, skillElement } = pendingSkillAction;
+            if (saveSkillProgress(skillId, completed)) {
+                closeProgressDialog();
+                renderCharacters(getVisibleCharacters());
+            }
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") closeProgressDialog();
+    });
+}
+
+function getVisibleCharacters() {
+    const cards = [...document.querySelectorAll(".character-card")];
+    return cards
+        .map(card => characters.find(character => character.id === card.dataset.characterId))
+        .filter(Boolean);
+}
+
+function openProgressDialog(skillId, skillName, skillElement) {
+    ensureProgressDialog();
+
+    const completed = isSkillCompleted(skillId);
+    pendingSkillAction = {
+        skillId,
+        completed: !completed,
+        skillElement
+    };
+
+    const dialog = document.querySelector("#personal-progress-dialog");
+    const title = dialog.querySelector("#progress-dialog-title");
+    const question = dialog.querySelector(".progress-dialog-question");
+    const confirm = dialog.querySelector("[data-progress-confirm]");
+
+    title.textContent = completed
+        ? "¿Deseas reabrir este requisito?"
+        : "¿Completaste este requisito?";
+
+    question.textContent = completed
+        ? "Puedes quitar la tilde y devolverlo a tu lista pendiente."
+        : "¿Deseas marcarlo como listo en tu dispositivo?";
+
+    dialog.querySelector("#progress-dialog-skill").textContent = skillName;
+    confirm.innerHTML = completed
+        ? '<i class="fa-solid fa-rotate-left"></i> Volver a pendiente'
+        : '<i class="fa-solid fa-check"></i> Sí, marcar como listo';
+
+    dialog.classList.add("visible");
+    document.body.classList.add("progress-dialog-open");
+    confirm.focus();
+}
+
+function closeProgressDialog() {
+    const dialog = document.querySelector("#personal-progress-dialog");
+    if (dialog) dialog.classList.remove("visible");
+    document.body.classList.remove("progress-dialog-open");
+    pendingSkillAction = null;
+}
+
+document.addEventListener("click", event => {
+    const skill = event.target.closest(".skill[data-skill-id]");
+    if (!skill) return;
+
+    event.preventDefault();
+    openProgressDialog(
+        skill.dataset.skillId,
+        skill.dataset.skillName,
+        skill
+    );
+});
+
+
+/* =========================================================
    10. CREATE SKILL
    ========================================================= */
 
 function createSkillHTML(
     skill,
-    type = "normal"
+    type = "normal",
+    characterId = "",
+    skillIndex = 0
 ) {
 
-    const text =
-        escapeHTML(
-            getSkillText(skill)
-        );
+    const rawText = getSkillText(skill);
+    const text = escapeHTML(rawText);
+    const star = isStarSkill(skill);
+    const skillId = `${characterId}::${type}::${skillIndex}`;
+    const completed = isSkillCompleted(skillId);
 
-    const star =
-        isStarSkill(skill);
+    let classes = "skill";
 
-
-    let classes =
-        "skill";
-
-
-    if (type === "special") {
-
-        classes += " special";
-
-    }
-
-
-    if (star) {
-
-        classes += " star";
-
-    }
-
+    if (type === "special") classes += " special";
+    if (star) classes += " star";
+    if (completed) classes += " completed";
 
     return `
-
-        <div class="${classes}">
+        <button
+            type="button"
+            class="${classes}"
+            data-skill-id="${escapeHTML(skillId)}"
+            data-skill-name="${text}"
+            aria-pressed="${completed}"
+            aria-label="${completed ? "Marcar como pendiente" : "Marcar como completado"}: ${text}"
+        >
+            <span class="skill-check-indicator" aria-hidden="true">
+                <i class="fa-solid ${completed ? "fa-check" : "fa-plus"}"></i>
+            </span>
 
             ${
                 star
-                    ? `<span class="skill-star">★</span>`
+                    ? `<span class="skill-star" aria-hidden="true">★</span>`
                     : ""
             }
 
-            <span class="skill-text">
-                ${text}
-            </span>
-
-        </div>
-
+            <span class="skill-text">${text}</span>
+            <span class="skill-completed-label">COMPLETADO</span>
+        </button>
     `;
-
 }
 
 
@@ -6410,7 +8998,8 @@ function createSkillHTML(
 function createSkillsSection(
     title,
     skills,
-    type
+    type,
+    characterId
 ) {
 
     if (
@@ -6426,10 +9015,12 @@ function createSkillsSection(
     const items =
         skills
             .map(
-                skill =>
+                (skill, index) =>
                     createSkillHTML(
                         skill,
-                        type
+                        type,
+                        characterId,
+                        index
                     )
             )
             .join("");
@@ -6544,14 +9135,16 @@ function createCharacterCard(
             ${createSkillsSection(
                 "NORMAL SKILLS",
                 character.normal,
-                "normal"
+                "normal",
+                character.id
             )}
 
 
             ${createSkillsSection(
     "SPECIAL / LOCKED",
     character.special,
-    "special"
+    "special",
+    character.id
 )}
 
 
