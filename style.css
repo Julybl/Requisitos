@@ -4747,3 +4747,374 @@ img {
 /* =========================================================
    END
 ========================================================= */
+
+/* MATCHDAY REDESIGN — capa visual, sin alterar contenido ni datos */
+:root{--blue:#1768ff;--blue-light:#55a4ff;--cyan:#55e6ff;--cyan-light:#b3f5ff;--black:#050b12;--black-soft:#071522;--card:rgba(7,20,32,.82);--card-strong:rgba(5,15,26,.96);--border:rgba(83,180,255,.25);--success:#a7ffcf;--glow-blue:0 0 34px rgba(23,104,255,.42);--glow-cyan:0 0 30px rgba(85,230,255,.35)}
+body{background:radial-gradient(ellipse at 50% 8%,rgba(16,83,145,.24),transparent 42%),linear-gradient(180deg,#06111d,#050b12 48%,#071522)}
+.molten-background{background:#06111b;opacity:.45}
+.background-overlay{background:linear-gradient(180deg,rgba(3,10,18,.48),rgba(3,10,18,.78)),radial-gradient(ellipse at 50% 30%,transparent,rgba(1,7,13,.65) 80%)}
+.hero-section{isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,rgba(33,124,255,.2),transparent 52%),linear-gradient(180deg,rgba(5,19,32,.28),rgba(5,11,18,.04) 72%)}
+.hero-section::before{top:0;height:100%;opacity:.22;background:linear-gradient(90deg,transparent 49.92%,rgba(110,203,255,.18) 50%,transparent 50.08%),radial-gradient(ellipse at 50% 100%,transparent 0 30%,rgba(102,190,255,.15) 30.1% 30.25%,transparent 30.4%),linear-gradient(90deg,transparent 8%,rgba(105,188,255,.10) 8.1%,transparent 8.2%,transparent 91.8%,rgba(105,188,255,.10) 91.9%,transparent 92%);animation:pitchGlow 8s ease-in-out infinite alternate}
+.hero-section::after{content:"";position:absolute;z-index:0;left:50%;bottom:-260px;width:min(900px,110vw);aspect-ratio:1;border:1px solid rgba(90,177,255,.13);border-radius:50%;box-shadow:0 0 0 55px rgba(90,177,255,.025),0 0 0 110px rgba(90,177,255,.018),inset 0 0 90px rgba(25,108,255,.06);transform:translateX(-50%);pointer-events:none}
+.stadium-lights{position:absolute;z-index:0;inset:0;pointer-events:none;background:radial-gradient(ellipse 32% 18% at 4% 8%,rgba(85,190,255,.18),transparent 75%),radial-gradient(ellipse 32% 18% at 96% 8%,rgba(85,190,255,.18),transparent 75%),repeating-linear-gradient(115deg,transparent 0 95px,rgba(73,160,255,.018) 96px 97px,transparent 98px 180px);animation:stadiumFlicker 7s ease-in-out infinite}
+.pitch-orbit{position:absolute;z-index:0;width:min(68vw,720px);aspect-ratio:1;left:50%;top:48%;border:1px solid rgba(80,170,255,.08);border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 38px rgba(80,170,255,.018),0 0 0 76px rgba(80,170,255,.012);animation:orbitPulse 9s ease-in-out infinite;pointer-events:none}
+.hero-ball{position:absolute;z-index:1;width:clamp(64px,8vw,112px);aspect-ratio:1;right:clamp(4%,12vw,17%);top:24%;border-radius:50%;opacity:.19;background:radial-gradient(circle at 32% 25%,#fff 0 3%,#c8eaff 10%,#315a83 62%,#071522 100%);box-shadow:inset -13px -16px 24px rgba(0,0,0,.65),0 0 42px rgba(67,157,255,.25);animation:ballFloat 7s ease-in-out infinite}
+.hero-ball:before,.hero-ball:after,.hero-ball span{content:"";position:absolute;border:2px solid rgba(3,18,34,.8)}
+.hero-ball:before{inset:29%;transform:rotate(22deg);clip-path:polygon(50% 0,100% 35%,80% 100%,20% 100%,0 35%);background:rgba(4,19,34,.58)}
+.hero-ball:after{inset:8% 35%;border-radius:50%;transform:rotate(45deg)}
+.hero-ball span{inset:35% 8%;border-radius:50%;transform:rotate(-42deg)}
+@keyframes pitchGlow{to{opacity:.42}}@keyframes stadiumFlicker{0%,100%{opacity:.65}50%{opacity:1}}@keyframes orbitPulse{0%,100%{opacity:.45;transform:translate(-50%,-50%) scale(.96)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.04)}}@keyframes ballFloat{0%,100%{transform:translate3d(0,0,0) rotate(-12deg)}50%{transform:translate3d(-22px,-28px,0) rotate(28deg)}}
+.site-header{border-bottom:1px solid rgba(83,180,255,.2);background:linear-gradient(180deg,rgba(3,12,22,.96),rgba(3,12,22,.78));box-shadow:0 12px 38px rgba(0,0,0,.22)}
+.site-header:after{height:2px;background:linear-gradient(90deg,transparent,#1768ff,#55e6ff,#1768ff,transparent);opacity:.8}
+.brand-icon{border-radius:12px 3px 12px 3px;background:linear-gradient(145deg,rgba(23,104,255,.6),rgba(85,230,255,.12));color:#a8eaff}
+.brand-sub,.section-kicker{color:#73caff}
+.hero-content{max-width:960px}
+.hero-eyebrow{color:#8ddcff;text-shadow:0 0 18px rgba(85,190,255,.5)}
+.title-main{background:linear-gradient(105deg,#fff 4%,#bceaff 28%,#55a4ff 58%,#1768ff 88%,#b3f5ff);background-size:220% auto;animation:titleReveal 1s .35s both,titleShine 8s 1.2s linear infinite;-webkit-background-clip:text;background-clip:text}
+@keyframes titleShine{to{background-position:220% center}}
+.hero-description{color:rgba(224,241,255,.72)}
+.search-box{border:1px solid rgba(85,180,255,.42);border-radius:8px 18px 8px 18px;background:linear-gradient(120deg,rgba(7,25,45,.96),rgba(7,18,34,.9));box-shadow:0 18px 65px rgba(0,0,0,.38),0 0 28px rgba(23,104,255,.12),inset 0 0 28px rgba(85,180,255,.045)}
+.search-box:focus-within{border-color:#6bdcff;box-shadow:0 18px 65px rgba(0,0,0,.42),0 0 32px rgba(23,104,255,.24)}
+.search-results{border-color:rgba(85,180,255,.32);background:rgba(4,15,28,.97)}
+.search-icon{color:#77cfff}
+.hero-stats{padding:19px 28px;width:max-content;max-width:100%;margin:44px auto 0;border:1px solid rgba(85,180,255,.16);border-radius:12px;background:linear-gradient(120deg,rgba(5,18,32,.66),rgba(12,39,66,.42));box-shadow:0 12px 40px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.04);backdrop-filter:blur(12px)}
+.stat-number{color:#a8eaff;text-shadow:0 0 18px rgba(85,180,255,.45)}
+.characters-section{padding-top:110px;background:linear-gradient(180deg,rgba(5,13,22,.12),rgba(7,19,31,.55) 24%,rgba(5,13,22,.16))}
+.section-title{text-shadow:0 10px 35px rgba(0,0,0,.32)}
+.section-title span{-webkit-text-stroke:1px rgba(128,204,255,.68)}
+.filter-bar{border-color:rgba(85,180,255,.19);border-radius:10px;background:rgba(5,19,33,.78);box-shadow:0 12px 35px rgba(0,0,0,.2)}
+.filter-button,.reset-button{border-radius:7px 14px 7px 14px}
+.filter-button.active,.filter-button:hover{background:linear-gradient(110deg,#1557d8,#1687c8);box-shadow:0 0 22px rgba(23,104,255,.28)}
+.characters-grid{perspective:1200px}
+.character-card{border-radius:13px 25px 13px 25px;background:linear-gradient(145deg,rgba(85,180,255,.24),rgba(23,104,255,.05));box-shadow:0 20px 55px rgba(0,0,0,.32);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s}
+.character-card:hover{transform:translateY(-9px) rotateX(1deg);box-shadow:0 28px 65px rgba(0,0,0,.45),0 0 28px rgba(23,104,255,.17)}
+.character-card-inner{border-radius:12px 24px 12px 24px;background:linear-gradient(145deg,rgba(8,27,46,.98),rgba(4,13,24,.97))}
+.character-card-inner:after{content:"";position:absolute;top:0;right:0;width:90px;height:90px;background:linear-gradient(135deg,transparent 49%,rgba(85,180,255,.09) 50%,transparent 51%);pointer-events:none}
+.character-name{color:#f2f9ff}
+.character-number{color:rgba(132,200,255,.46)}
+.skill{border-color:rgba(104,183,255,.15);border-radius:7px 12px 7px 12px;background:rgba(8,28,48,.7);transition:transform .25s,border-color .25s,background .25s}
+.skill:hover{transform:translateX(4px);border-color:rgba(85,190,255,.5);background:rgba(23,104,255,.13)}
+.skill.special{border-color:rgba(69,167,255,.26)}
+.star{color:#a8eaff;text-shadow:0 0 12px rgba(85,180,255,.5)}
+.tachibana-warning{border-color:rgba(85,180,255,.4);background:linear-gradient(135deg,rgba(23,104,255,.18),rgba(8,30,50,.3))}
+.quick-search-card{border-radius:15px 30px 15px 30px;border-color:rgba(85,180,255,.25);background:radial-gradient(circle at 85% 50%,rgba(23,104,255,.2),transparent 34%),linear-gradient(120deg,rgba(7,25,44,.96),rgba(4,13,24,.92))}
+.quick-search-card:after{content:"";position:absolute;inset:12px;border:1px solid rgba(125,200,255,.08);border-radius:9px 23px 9px 23px;pointer-events:none}
+.quick-search-symbol{color:rgba(85,180,255,.15)}
+.quick-search-button,.reset-button{background:linear-gradient(110deg,#1557d8,#1687c8);box-shadow:0 12px 30px rgba(23,104,255,.2)}
+.quick-search-button:hover,.reset-button:hover{transform:translateY(-3px);box-shadow:0 15px 36px rgba(23,104,255,.35)}
+.site-footer{border-top:1px solid rgba(85,180,255,.16);background:rgba(3,11,20,.88)}
+.footer-logo{color:#8ddcff}
+.scroll-top{border:1px solid rgba(85,180,255,.35);border-radius:9px 16px 9px 16px;background:linear-gradient(145deg,#1557d8,#087da9);box-shadow:0 8px 28px rgba(0,0,0,.3),0 0 20px rgba(23,104,255,.2)}
+.loading-spinner{border-color:rgba(85,180,255,.16);border-top-color:#6bdcff}
+.status-dot{background:#9affcf;box-shadow:0 0 9px #9affcf,0 0 20px rgba(154,255,207,.4)}
+.gender-notice{background:linear-gradient(90deg,#071c36,#0d438c 48%,#071c36);border-bottom-color:rgba(111,202,255,.45)}
+.gender-notice-icon{border-radius:9px 16px 9px 16px;color:#b6eaff}
+@media(max-width:760px){.hero-ball{right:5%;top:15%;width:62px;opacity:.12}.pitch-orbit{width:110vw;top:55%}.hero-stats{width:100%;justify-content:center;padding:16px 10px}.characters-section{padding-top:75px}.character-card:hover{transform:translateY(-4px)}.quick-search-card{padding:30px 22px}}
+@media(max-width:480px){.hero-ball{display:none}.hero-stats{gap:12px}.stat-divider{height:25px}}
+@media(prefers-reduced-motion:reduce){.hero-ball,.pitch-orbit,.stadium-lights,.hero-section:before,.title-main{animation:none!important}}
+
+
+
+/* =========================================================
+   PERSONAL REQUIREMENTS CHECKLIST
+   Local progress / mobile-first interaction
+========================================================= */
+
+.skill[data-skill-id] {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid transparent;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    position: relative;
+    padding-right: 104px;
+}
+
+.skill[data-skill-id]:focus-visible {
+    outline: 2px solid var(--cyan-light);
+    outline-offset: 3px;
+}
+
+.skill-check-indicator {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    display: grid;
+    place-items: center;
+    margin-top: 1px;
+    border: 1px solid rgba(100,232,255,.38);
+    border-radius: 6px;
+    color: transparent;
+    background: rgba(3,12,28,.72);
+    box-shadow: inset 0 0 10px rgba(39,173,209,.08);
+    transition: .22s ease;
+}
+
+.skill-check-indicator i {
+    font-size: 10px;
+}
+
+.skill-text {
+    flex: 1;
+    min-width: 0;
+    text-decoration: inherit;
+    text-decoration-color: inherit;
+    text-decoration-thickness: inherit;
+}
+
+.skill-completed-label {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--success);
+    font-family: var(--font-display);
+    font-size: 7px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    opacity: 0;
+    transition: .2s ease;
+    pointer-events: none;
+}
+
+.skill.completed {
+    border-color: rgba(85,244,196,.28);
+    background: linear-gradient(100deg, rgba(85,244,196,.10), rgba(39,173,209,.045));
+    color: rgba(220,255,245,.86);
+    box-shadow: inset 3px 0 0 rgba(85,244,196,.75), 0 0 18px rgba(85,244,196,.045);
+}
+
+.skill.completed .skill-check-indicator {
+    color: #03130f;
+    border-color: var(--success);
+    background: var(--success);
+    box-shadow: 0 0 14px rgba(85,244,196,.28);
+}
+
+.skill.completed .skill-completed-label {
+    opacity: 1;
+}
+
+.skill.special.completed,
+.skill.star.special.completed {
+    color: rgba(220,255,245,.78);
+    text-decoration-line: line-through;
+    text-decoration-color: rgba(85,244,196,.75);
+}
+
+.skill.special.completed::before {
+    color: var(--success);
+}
+
+.skill.star.completed {
+    border-color: rgba(85,244,196,.38);
+}
+
+.progress-dialog-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: grid;
+    place-items: center;
+    padding: 22px;
+    background: rgba(0,3,12,.78);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .25s ease, visibility .25s ease;
+}
+
+.progress-dialog-backdrop.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.progress-dialog {
+    position: relative;
+    width: min(100%, 430px);
+    padding: 32px 28px 24px;
+    overflow: hidden;
+    border: 1px solid rgba(100,232,255,.3);
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 50% -15%, rgba(39,173,209,.2), transparent 48%),
+        linear-gradient(145deg, rgba(7,18,39,.98), rgba(2,6,17,.98));
+    box-shadow: 0 28px 90px rgba(0,0,0,.62), 0 0 35px rgba(11,51,189,.16), inset 0 1px rgba(255,255,255,.07);
+    text-align: center;
+    transform: translateY(18px) scale(.97);
+    transition: transform .3s cubic-bezier(.16,1,.3,1);
+}
+
+.progress-dialog-backdrop.visible .progress-dialog {
+    transform: translateY(0) scale(1);
+}
+
+.progress-dialog::before,
+.progress-dialog::after {
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    pointer-events: none;
+}
+
+.progress-dialog::before {
+    top: 0;
+    left: 0;
+    border-top: 1px solid rgba(100,232,255,.55);
+    border-left: 1px solid rgba(100,232,255,.55);
+    border-top-left-radius: 22px;
+}
+
+.progress-dialog::after {
+    right: 0;
+    bottom: 0;
+    border-right: 1px solid rgba(100,232,255,.3);
+    border-bottom: 1px solid rgba(100,232,255,.3);
+    border-bottom-right-radius: 22px;
+}
+
+.progress-dialog-orb {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 16px;
+    border: 1px solid rgba(100,232,255,.48);
+    border-radius: 17px;
+    color: var(--cyan-light);
+    background: linear-gradient(145deg, rgba(11,51,189,.42), rgba(39,173,209,.12));
+    box-shadow: 0 0 28px rgba(39,173,209,.18), inset 0 0 18px rgba(100,232,255,.08);
+    font-size: 20px;
+}
+
+.progress-dialog-eyebrow {
+    color: var(--cyan);
+    font-family: var(--font-display);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: .25em;
+}
+
+.progress-dialog h2 {
+    margin: 12px 0 9px;
+    color: var(--white);
+    font-family: var(--font-display);
+    font-size: clamp(17px, 4vw, 21px);
+    line-height: 1.4;
+}
+
+.progress-dialog-question {
+    color: var(--white-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.progress-dialog-skill {
+    margin: 22px 0;
+    padding: 14px 16px;
+    border: 1px solid rgba(100,232,255,.18);
+    border-radius: 12px;
+    color: var(--white);
+    background: rgba(39,173,209,.07);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.progress-dialog-actions {
+    display: grid;
+    grid-template-columns: 1fr 1.45fr;
+    gap: 10px;
+}
+
+.progress-dialog-actions button {
+    min-height: 46px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.progress-dialog-actions button:active {
+    transform: scale(.97);
+}
+
+.progress-dialog-cancel {
+    border: 1px solid rgba(255,255,255,.12);
+    color: rgba(255,255,255,.7);
+    background: rgba(255,255,255,.045);
+}
+
+.progress-dialog-cancel:hover {
+    background: rgba(255,255,255,.09);
+}
+
+.progress-dialog-confirm {
+    color: #02130f;
+    background: linear-gradient(110deg, #55f4c4, #64e8ff);
+    box-shadow: 0 7px 22px rgba(85,244,196,.17);
+}
+
+.progress-dialog-confirm:hover {
+    box-shadow: 0 8px 28px rgba(85,244,196,.3);
+}
+
+.progress-dialog-footnote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 19px;
+    color: rgba(255,255,255,.4);
+    font-size: 9px;
+}
+
+.progress-dialog-footnote i {
+    color: var(--success);
+}
+
+body.progress-dialog-open {
+    overflow: hidden;
+}
+
+@media (max-width: 600px) {
+    .skill[data-skill-id] {
+        min-height: 48px;
+        padding: 11px 88px 11px 10px;
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .skill-completed-label {
+        right: 8px;
+        font-size: 6px;
+    }
+
+    .progress-dialog {
+        padding: 28px 19px 21px;
+        border-radius: 19px;
+    }
+
+    .progress-dialog-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-dialog-actions button {
+        min-height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .progress-dialog-backdrop,
+    .progress-dialog,
+    .skill-check-indicator,
+    .skill-completed-label {
+        transition: none !important;
+    }
+}
