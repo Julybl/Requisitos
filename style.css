@@ -5118,3 +5118,39 @@ body.progress-dialog-open {
         transition: none !important;
     }
 }
+
+/* =========================================================
+   FIX RESPONSIVE & SCROLL TÁCTIL DEL BUSCADOR EN MÓVILES
+========================================================= */
+
+/* 1. Evita que .hero-section recorte o bloquee el dropdown */
+.hero-section {
+    overflow: visible !important;
+}
+
+/* 2. Mejora el scroll con el dedo dentro de los resultados */
+.search-results {
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+    max-height: min(360px, 45dvh);
+}
+
+/* 3. Ajustes específicos para teléfonos */
+@media (max-width: 720px) {
+    .character-search {
+        font-size: 16px; /* Evita el zoom automático en iOS */
+    }
+
+    .search-results {
+        max-height: 42dvh; /* Deja espacio visible incluso con el teclado abierto */
+        z-index: 1200;
+    }
+
+    .search-result {
+        min-height: 52px;
+        padding: 12px 14px;
+    }
+}
